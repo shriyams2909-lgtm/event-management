@@ -1,0 +1,7 @@
+venue_id,city,capacity,events_hosted,venue_name
+V01,Bengaluru,500,28,Bengaluru Convention Centre (synthetic)
+V02,Chennai,1200,37,Chennai Convention Centre (synthetic)
+V03,Delhi NCR,500,3,Delhi NCR Convention Centre (synthetic)
+V04,Hyderabad,500,13,Hyderabad Convention Centre (synthetic)
+V05,Mumbai,500,13,Mumbai Convention Centre (synthetic)
+V06,Pune,300,6,Pune Convention Centre (synthetic)

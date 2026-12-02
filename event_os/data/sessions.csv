@@ -1,0 +1,1001 @@
+session_id,event_id,title,topic,speaker_id,start_time,end_time,room,room_capacity
+E01-S0,E01,AI & ML: Keynote: where the field goes next,AI & ML,S264,09:00,10:00,Hall A,250
+E01-S1,E01,Data Engineering: Deep dive: building at scale,Data Engineering,S09,10:00,11:00,Hall B,250
+E01-S2,E01,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S165,11:00,12:00,Hall C,250
+E01-S3,E01,Product Management: Hands-on lab,Product Management,S52,12:00,13:00,Hall A,250
+E01-S4,E01,AI & ML: Fireside chat: scaling teams,AI & ML,S32,13:00,14:00,Hall B,250
+E01-S5,E01,Data Engineering: Case study: pilot to platform,Data Engineering,S73,14:00,15:00,Hall C,250
+E01-S6,E01,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S45,15:00,16:00,Hall A,250
+E01-S7,E01,Product Management: Deep dive: building at scale,Product Management,S12,16:00,17:00,Hall B,250
+E01-S8,E01,AI & ML: Panel: lessons from production,AI & ML,S88,17:00,18:00,Hall C,250
+E01-S9,E01,Data Engineering: Hands-on lab,Data Engineering,S33,18:00,19:00,Hall A,250
+E02-S0,E02,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S114,09:00,10:00,Hall A,40
+E02-S1,E02,Security: Deep dive: building at scale,Security,S91,10:00,11:00,Hall B,40
+E02-S2,E02,Data Engineering: Panel: lessons from production,Data Engineering,S153,11:00,12:00,Hall C,40
+E02-S3,E02,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S258,12:00,13:00,Hall A,40
+E02-S4,E02,Security: Fireside chat: scaling teams,Security,S43,13:00,14:00,Hall B,40
+E02-S5,E02,Data Engineering: Case study: pilot to platform,Data Engineering,S257,14:00,15:00,Hall C,40
+E02-S6,E02,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S162,15:00,16:00,Hall A,40
+E02-S7,E02,Security: Deep dive: building at scale,Security,S299,16:00,17:00,Hall B,40
+E02-S8,E02,Data Engineering: Panel: lessons from production,Data Engineering,S121,17:00,18:00,Hall C,40
+E02-S9,E02,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S26,18:00,19:00,Hall A,40
+E03-S0,E03,Product Management: Keynote: where the field goes next,Product Management,S60,09:00,10:00,Hall A,600
+E03-S1,E03,Design & UX: Deep dive: building at scale,Design & UX,S07,10:00,11:00,Hall B,600
+E03-S2,E03,Product Management: Panel: lessons from production,Product Management,S260,11:00,12:00,Hall C,600
+E03-S3,E03,Design & UX: Hands-on lab,Design & UX,S167,12:00,13:00,Hall A,600
+E03-S4,E03,Product Management: Fireside chat: scaling teams,Product Management,S260,13:00,14:00,Hall B,600
+E03-S5,E03,Design & UX: Case study: pilot to platform,Design & UX,S183,14:00,15:00,Hall C,600
+E03-S6,E03,Product Management: Keynote: where the field goes next,Product Management,S276,15:00,16:00,Hall A,600
+E03-S7,E03,Design & UX: Deep dive: building at scale,Design & UX,S71,16:00,17:00,Hall B,600
+E03-S8,E03,Product Management: Panel: lessons from production,Product Management,S100,17:00,18:00,Hall C,600
+E03-S9,E03,Design & UX: Hands-on lab,Design & UX,S239,18:00,19:00,Hall A,600
+E04-S0,E04,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S246,09:00,10:00,Hall A,75
+E04-S1,E04,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S285,10:00,11:00,Hall B,75
+E04-S2,E04,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S262,11:00,12:00,Hall C,75
+E04-S3,E04,Leadership & Culture: Hands-on lab,Leadership & Culture,S101,12:00,13:00,Hall A,75
+E04-S4,E04,Sales & Marketing: Fireside chat: scaling teams,Sales & Marketing,S198,13:00,14:00,Hall B,75
+E04-S5,E04,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S277,14:00,15:00,Hall C,75
+E04-S6,E04,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S78,15:00,16:00,Hall A,75
+E04-S7,E04,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S29,16:00,17:00,Hall B,75
+E04-S8,E04,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S150,17:00,18:00,Hall C,75
+E04-S9,E04,Leadership & Culture: Hands-on lab,Leadership & Culture,S141,18:00,19:00,Hall A,75
+E05-S0,E05,AI & ML: Keynote: where the field goes next,AI & ML,S208,09:00,10:00,Hall A,200
+E05-S1,E05,Data Engineering: Deep dive: building at scale,Data Engineering,S57,10:00,11:00,Hall B,200
+E05-S2,E05,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S138,11:00,12:00,Hall C,200
+E05-S3,E05,Security: Hands-on lab,Security,S179,12:00,13:00,Hall A,200
+E05-S4,E05,AI & ML: Fireside chat: scaling teams,AI & ML,S176,13:00,14:00,Hall B,200
+E05-S5,E05,Data Engineering: Case study: pilot to platform,Data Engineering,S17,14:00,15:00,Hall C,200
+E05-S6,E05,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S26,15:00,16:00,Hall A,200
+E05-S7,E05,Security: Deep dive: building at scale,Security,S155,16:00,17:00,Hall B,200
+E05-S8,E05,AI & ML: Panel: lessons from production,AI & ML,S112,17:00,18:00,Hall C,200
+E05-S9,E05,Data Engineering: Hands-on lab,Data Engineering,S49,18:00,19:00,Hall A,200
+E06-S0,E06,Design & UX: Keynote: where the field goes next,Design & UX,S239,09:00,10:00,Hall A,30
+E06-S1,E06,Product Management: Deep dive: building at scale,Product Management,S124,10:00,11:00,Hall B,30
+E06-S2,E06,Design & UX: Panel: lessons from production,Design & UX,S175,11:00,12:00,Hall C,30
+E06-S3,E06,Product Management: Hands-on lab,Product Management,S204,12:00,13:00,Hall A,30
+E06-S4,E06,Design & UX: Fireside chat: scaling teams,Design & UX,S215,13:00,14:00,Hall B,30
+E06-S5,E06,Product Management: Case study: pilot to platform,Product Management,S100,14:00,15:00,Hall C,30
+E06-S6,E06,Design & UX: Keynote: where the field goes next,Design & UX,S07,15:00,16:00,Hall A,30
+E06-S7,E06,Product Management: Deep dive: building at scale,Product Management,S156,16:00,17:00,Hall B,30
+E06-S8,E06,Design & UX: Panel: lessons from production,Design & UX,S71,17:00,18:00,Hall C,30
+E06-S9,E06,Product Management: Hands-on lab,Product Management,S284,18:00,19:00,Hall A,30
+E07-S0,E07,Data Engineering: Keynote: where the field goes next,Data Engineering,S273,09:00,10:00,Hall A,100
+E07-S1,E07,Product Management: Deep dive: building at scale,Product Management,S260,10:00,11:00,Hall B,100
+E07-S2,E07,Data Engineering: Panel: lessons from production,Data Engineering,S233,11:00,12:00,Hall C,100
+E07-S3,E07,Product Management: Hands-on lab,Product Management,S292,12:00,13:00,Hall A,100
+E07-S4,E07,Data Engineering: Fireside chat: scaling teams,Data Engineering,S289,13:00,14:00,Hall B,100
+E07-S5,E07,Product Management: Case study: pilot to platform,Product Management,S52,14:00,15:00,Hall C,100
+E07-S6,E07,Data Engineering: Keynote: where the field goes next,Data Engineering,S185,15:00,16:00,Hall A,100
+E07-S7,E07,Product Management: Deep dive: building at scale,Product Management,S148,16:00,17:00,Hall B,100
+E07-S8,E07,Data Engineering: Panel: lessons from production,Data Engineering,S09,17:00,18:00,Hall C,100
+E07-S9,E07,Product Management: Hands-on lab,Product Management,S236,18:00,19:00,Hall A,100
+E08-S0,E08,Security: Keynote: where the field goes next,Security,S35,09:00,10:00,Hall A,200
+E08-S1,E08,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S282,10:00,11:00,Hall B,200
+E08-S2,E08,AI & ML: Panel: lessons from production,AI & ML,S208,11:00,12:00,Hall C,200
+E08-S3,E08,Leadership & Culture: Hands-on lab,Leadership & Culture,S69,12:00,13:00,Hall A,200
+E08-S4,E08,Security: Fireside chat: scaling teams,Security,S11,13:00,14:00,Hall B,200
+E08-S5,E08,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S298,14:00,15:00,Hall C,200
+E08-S6,E08,AI & ML: Keynote: where the field goes next,AI & ML,S240,15:00,16:00,Hall A,200
+E08-S7,E08,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S133,16:00,17:00,Hall B,200
+E08-S8,E08,Security: Panel: lessons from production,Security,S243,17:00,18:00,Hall C,200
+E08-S9,E08,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S234,18:00,19:00,Hall A,200
+E09-S0,E09,Data Engineering: Keynote: where the field goes next,Data Engineering,S185,09:00,10:00,Hall A,150
+E09-S1,E09,Security: Deep dive: building at scale,Security,S155,10:00,11:00,Hall B,150
+E09-S2,E09,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S10,11:00,12:00,Hall C,150
+E09-S3,E09,Data Engineering: Hands-on lab,Data Engineering,S89,12:00,13:00,Hall A,150
+E09-S4,E09,Security: Fireside chat: scaling teams,Security,S91,13:00,14:00,Hall B,150
+E09-S5,E09,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S34,14:00,15:00,Hall C,150
+E09-S6,E09,Data Engineering: Keynote: where the field goes next,Data Engineering,S209,15:00,16:00,Hall A,150
+E09-S7,E09,Security: Deep dive: building at scale,Security,S51,16:00,17:00,Hall B,150
+E09-S8,E09,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S74,17:00,18:00,Hall C,150
+E09-S9,E09,Data Engineering: Hands-on lab,Data Engineering,S193,18:00,19:00,Hall A,150
+E10-S0,E10,Design & UX: Keynote: where the field goes next,Design & UX,S159,09:00,10:00,Hall A,75
+E10-S1,E10,AI & ML: Deep dive: building at scale,AI & ML,S168,10:00,11:00,Hall B,75
+E10-S2,E10,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S253,11:00,12:00,Hall C,75
+E10-S3,E10,Design & UX: Hands-on lab,Design & UX,S135,12:00,13:00,Hall A,75
+E10-S4,E10,AI & ML: Fireside chat: scaling teams,AI & ML,S184,13:00,14:00,Hall B,75
+E10-S5,E10,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S189,14:00,15:00,Hall C,75
+E10-S6,E10,Design & UX: Keynote: where the field goes next,Design & UX,S39,15:00,16:00,Hall A,75
+E10-S7,E10,AI & ML: Deep dive: building at scale,AI & ML,S152,16:00,17:00,Hall B,75
+E10-S8,E10,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S165,17:00,18:00,Hall C,75
+E10-S9,E10,Design & UX: Hands-on lab,Design & UX,S47,18:00,19:00,Hall A,75
+E11-S0,E11,Security: Keynote: where the field goes next,Security,S35,09:00,10:00,Hall A,250
+E11-S1,E11,Design & UX: Deep dive: building at scale,Design & UX,S79,10:00,11:00,Hall B,250
+E11-S2,E11,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S130,11:00,12:00,Hall C,250
+E11-S3,E11,AI & ML: Hands-on lab,AI & ML,S128,12:00,13:00,Hall A,250
+E11-S4,E11,Security: Fireside chat: scaling teams,Security,S67,13:00,14:00,Hall B,250
+E11-S5,E11,Design & UX: Case study: pilot to platform,Design & UX,S119,14:00,15:00,Hall C,250
+E11-S6,E11,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S90,15:00,16:00,Hall A,250
+E11-S7,E11,AI & ML: Deep dive: building at scale,AI & ML,S272,16:00,17:00,Hall B,250
+E11-S8,E11,Security: Panel: lessons from production,Security,S195,17:00,18:00,Hall C,250
+E11-S9,E11,Design & UX: Hands-on lab,Design & UX,S279,18:00,19:00,Hall A,250
+E12-S0,E12,Design & UX: Keynote: where the field goes next,Design & UX,S199,09:00,10:00,Hall A,100
+E12-S1,E12,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S158,10:00,11:00,Hall B,100
+E12-S2,E12,Data Engineering: Panel: lessons from production,Data Engineering,S145,11:00,12:00,Hall C,100
+E12-S3,E12,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S82,12:00,13:00,Hall A,100
+E12-S4,E12,Design & UX: Fireside chat: scaling teams,Design & UX,S55,13:00,14:00,Hall B,100
+E12-S5,E12,Sales & Marketing: Case study: pilot to platform,Sales & Marketing,S238,14:00,15:00,Hall C,100
+E12-S6,E12,Data Engineering: Keynote: where the field goes next,Data Engineering,S113,15:00,16:00,Hall A,100
+E12-S7,E12,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S50,16:00,17:00,Hall B,100
+E12-S8,E12,Design & UX: Panel: lessons from production,Design & UX,S127,17:00,18:00,Hall C,100
+E12-S9,E12,Sales & Marketing: Hands-on lab,Sales & Marketing,S150,18:00,19:00,Hall A,100
+E13-S0,E13,Security: Keynote: where the field goes next,Security,S203,09:00,10:00,Hall A,50
+E13-S1,E13,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S293,10:00,11:00,Hall B,50
+E13-S2,E13,Security: Panel: lessons from production,Security,S299,11:00,12:00,Hall C,50
+E13-S3,E13,Leadership & Culture: Hands-on lab,Leadership & Culture,S261,12:00,13:00,Hall A,50
+E13-S4,E13,Security: Fireside chat: scaling teams,Security,S251,13:00,14:00,Hall B,50
+E13-S5,E13,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S277,14:00,15:00,Hall C,50
+E13-S6,E13,Security: Keynote: where the field goes next,Security,S219,15:00,16:00,Hall A,50
+E13-S7,E13,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S29,16:00,17:00,Hall B,50
+E13-S8,E13,Security: Panel: lessons from production,Security,S75,17:00,18:00,Hall C,50
+E13-S9,E13,Leadership & Culture: Hands-on lab,Leadership & Culture,S141,18:00,19:00,Hall A,50
+E14-S0,E14,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S238,09:00,10:00,Hall A,200
+E14-S1,E14,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S229,10:00,11:00,Hall B,200
+E14-S2,E14,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S262,11:00,12:00,Hall C,200
+E14-S3,E14,Leadership & Culture: Hands-on lab,Leadership & Culture,S45,12:00,13:00,Hall A,200
+E14-S4,E14,Sales & Marketing: Fireside chat: scaling teams,Sales & Marketing,S182,13:00,14:00,Hall B,200
+E14-S5,E14,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S229,14:00,15:00,Hall C,200
+E14-S6,E14,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S118,15:00,16:00,Hall A,200
+E14-S7,E14,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S101,16:00,17:00,Hall B,200
+E14-S8,E14,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S198,17:00,18:00,Hall C,200
+E14-S9,E14,Leadership & Culture: Hands-on lab,Leadership & Culture,S261,18:00,19:00,Hall A,200
+E15-S0,E15,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S133,09:00,10:00,Hall A,100
+E15-S1,E15,Product Management: Deep dive: building at scale,Product Management,S124,10:00,11:00,Hall B,100
+E15-S2,E15,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S21,11:00,12:00,Hall C,100
+E15-S3,E15,Product Management: Hands-on lab,Product Management,S76,12:00,13:00,Hall A,100
+E15-S4,E15,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S21,13:00,14:00,Hall B,100
+E15-S5,E15,Product Management: Case study: pilot to platform,Product Management,S268,14:00,15:00,Hall C,100
+E15-S6,E15,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S253,15:00,16:00,Hall A,100
+E15-S7,E15,Product Management: Deep dive: building at scale,Product Management,S212,16:00,17:00,Hall B,100
+E15-S8,E15,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S61,17:00,18:00,Hall C,100
+E15-S9,E15,Product Management: Hands-on lab,Product Management,S140,18:00,19:00,Hall A,100
+E16-S0,E16,Security: Keynote: where the field goes next,Security,S03,09:00,10:00,Hall A,200
+E16-S1,E16,Design & UX: Deep dive: building at scale,Design & UX,S287,10:00,11:00,Hall B,200
+E16-S2,E16,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S14,11:00,12:00,Hall C,200
+E16-S3,E16,Leadership & Culture: Hands-on lab,Leadership & Culture,S181,12:00,13:00,Hall A,200
+E16-S4,E16,Security: Fireside chat: scaling teams,Security,S147,13:00,14:00,Hall B,200
+E16-S5,E16,Design & UX: Case study: pilot to platform,Design & UX,S175,14:00,15:00,Hall C,200
+E16-S6,E16,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S30,15:00,16:00,Hall A,200
+E16-S7,E16,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S109,16:00,17:00,Hall B,200
+E16-S8,E16,Security: Panel: lessons from production,Security,S251,17:00,18:00,Hall C,200
+E16-S9,E16,Design & UX: Hands-on lab,Design & UX,S247,18:00,19:00,Hall A,200
+E17-S0,E17,Security: Keynote: where the field goes next,Security,S123,09:00,10:00,Hall A,150
+E17-S1,E17,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S173,10:00,11:00,Hall B,150
+E17-S2,E17,Security: Panel: lessons from production,Security,S243,11:00,12:00,Hall C,150
+E17-S3,E17,Leadership & Culture: Hands-on lab,Leadership & Culture,S189,12:00,13:00,Hall A,150
+E17-S4,E17,Security: Fireside chat: scaling teams,Security,S123,13:00,14:00,Hall B,150
+E17-S5,E17,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S277,14:00,15:00,Hall C,150
+E17-S6,E17,Security: Keynote: where the field goes next,Security,S299,15:00,16:00,Hall A,150
+E17-S7,E17,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S77,16:00,17:00,Hall B,150
+E17-S8,E17,Security: Panel: lessons from production,Security,S11,17:00,18:00,Hall C,150
+E17-S9,E17,Leadership & Culture: Hands-on lab,Leadership & Culture,S237,18:00,19:00,Hall A,150
+E18-S0,E18,Security: Keynote: where the field goes next,Security,S35,09:00,10:00,Hall A,150
+E18-S1,E18,AI & ML: Deep dive: building at scale,AI & ML,S240,10:00,11:00,Hall B,150
+E18-S2,E18,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S230,11:00,12:00,Hall C,150
+E18-S3,E18,Security: Hands-on lab,Security,S19,12:00,13:00,Hall A,150
+E18-S4,E18,AI & ML: Fireside chat: scaling teams,AI & ML,S160,13:00,14:00,Hall B,150
+E18-S5,E18,Sales & Marketing: Case study: pilot to platform,Sales & Marketing,S214,14:00,15:00,Hall C,150
+E18-S6,E18,Security: Keynote: where the field goes next,Security,S27,15:00,16:00,Hall A,150
+E18-S7,E18,AI & ML: Deep dive: building at scale,AI & ML,S248,16:00,17:00,Hall B,150
+E18-S8,E18,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S38,17:00,18:00,Hall C,150
+E18-S9,E18,Security: Hands-on lab,Security,S163,18:00,19:00,Hall A,150
+E19-S0,E19,Data Engineering: Keynote: where the field goes next,Data Engineering,S01,09:00,10:00,Hall A,50
+E19-S1,E19,Security: Deep dive: building at scale,Security,S35,10:00,11:00,Hall B,50
+E19-S2,E19,Data Engineering: Panel: lessons from production,Data Engineering,S217,11:00,12:00,Hall C,50
+E19-S3,E19,Security: Hands-on lab,Security,S19,12:00,13:00,Hall A,50
+E19-S4,E19,Data Engineering: Fireside chat: scaling teams,Data Engineering,S273,13:00,14:00,Hall B,50
+E19-S5,E19,Security: Case study: pilot to platform,Security,S03,14:00,15:00,Hall C,50
+E19-S6,E19,Data Engineering: Keynote: where the field goes next,Data Engineering,S185,15:00,16:00,Hall A,50
+E19-S7,E19,Security: Deep dive: building at scale,Security,S107,16:00,17:00,Hall B,50
+E19-S8,E19,Data Engineering: Panel: lessons from production,Data Engineering,S185,17:00,18:00,Hall C,50
+E19-S9,E19,Security: Hands-on lab,Security,S187,18:00,19:00,Hall A,50
+E20-S0,E20,Security: Keynote: where the field goes next,Security,S195,09:00,10:00,Hall A,75
+E20-S1,E20,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S173,10:00,11:00,Hall B,75
+E20-S2,E20,Data Engineering: Panel: lessons from production,Data Engineering,S289,11:00,12:00,Hall C,75
+E20-S3,E20,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S154,12:00,13:00,Hall A,75
+E20-S4,E20,Security: Fireside chat: scaling teams,Security,S259,13:00,14:00,Hall B,75
+E20-S5,E20,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S125,14:00,15:00,Hall C,75
+E20-S6,E20,Data Engineering: Keynote: where the field goes next,Data Engineering,S185,15:00,16:00,Hall A,75
+E20-S7,E20,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S202,16:00,17:00,Hall B,75
+E20-S8,E20,Security: Panel: lessons from production,Security,S115,17:00,18:00,Hall C,75
+E20-S9,E20,Leadership & Culture: Hands-on lab,Leadership & Culture,S261,18:00,19:00,Hall A,75
+E21-S0,E21,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S85,09:00,10:00,Hall A,100
+E21-S1,E21,Design & UX: Deep dive: building at scale,Design & UX,S247,10:00,11:00,Hall B,100
+E21-S2,E21,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S58,11:00,12:00,Hall C,100
+E21-S3,E21,Leadership & Culture: Hands-on lab,Leadership & Culture,S213,12:00,13:00,Hall A,100
+E21-S4,E21,Design & UX: Fireside chat: scaling teams,Design & UX,S247,13:00,14:00,Hall B,100
+E21-S5,E21,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S90,14:00,15:00,Hall C,100
+E21-S6,E21,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S77,15:00,16:00,Hall A,100
+E21-S7,E21,Design & UX: Deep dive: building at scale,Design & UX,S279,16:00,17:00,Hall B,100
+E21-S8,E21,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S194,17:00,18:00,Hall C,100
+E21-S9,E21,Leadership & Culture: Hands-on lab,Leadership & Culture,S253,18:00,19:00,Hall A,100
+E22-S0,E22,Product Management: Keynote: where the field goes next,Product Management,S284,09:00,10:00,Hall A,50
+E22-S1,E22,Design & UX: Deep dive: building at scale,Design & UX,S287,10:00,11:00,Hall B,50
+E22-S2,E22,Data Engineering: Panel: lessons from production,Data Engineering,S249,11:00,12:00,Hall C,50
+E22-S3,E22,Product Management: Hands-on lab,Product Management,S180,12:00,13:00,Hall A,50
+E22-S4,E22,Design & UX: Fireside chat: scaling teams,Design & UX,S287,13:00,14:00,Hall B,50
+E22-S5,E22,Data Engineering: Case study: pilot to platform,Data Engineering,S97,14:00,15:00,Hall C,50
+E22-S6,E22,Product Management: Keynote: where the field goes next,Product Management,S164,15:00,16:00,Hall A,50
+E22-S7,E22,Design & UX: Deep dive: building at scale,Design & UX,S135,16:00,17:00,Hall B,50
+E22-S8,E22,Data Engineering: Panel: lessons from production,Data Engineering,S97,17:00,18:00,Hall C,50
+E22-S9,E22,Product Management: Hands-on lab,Product Management,S100,18:00,19:00,Hall A,50
+E23-S0,E23,Data Engineering: Keynote: where the field goes next,Data Engineering,S289,09:00,10:00,Hall A,200
+E23-S1,E23,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S101,10:00,11:00,Hall B,200
+E23-S2,E23,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S34,11:00,12:00,Hall C,200
+E23-S3,E23,Data Engineering: Hands-on lab,Data Engineering,S129,12:00,13:00,Hall A,200
+E23-S4,E23,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S109,13:00,14:00,Hall B,200
+E23-S5,E23,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S282,14:00,15:00,Hall C,200
+E23-S6,E23,Data Engineering: Keynote: where the field goes next,Data Engineering,S233,15:00,16:00,Hall A,200
+E23-S7,E23,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S149,16:00,17:00,Hall B,200
+E23-S8,E23,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S250,17:00,18:00,Hall C,200
+E23-S9,E23,Data Engineering: Hands-on lab,Data Engineering,S121,18:00,19:00,Hall A,200
+E24-S0,E24,Security: Keynote: where the field goes next,Security,S67,09:00,10:00,Hall A,50
+E24-S1,E24,Design & UX: Deep dive: building at scale,Design & UX,S191,10:00,11:00,Hall B,50
+E24-S2,E24,Data Engineering: Panel: lessons from production,Data Engineering,S185,11:00,12:00,Hall C,50
+E24-S3,E24,Leadership & Culture: Hands-on lab,Leadership & Culture,S85,12:00,13:00,Hall A,50
+E24-S4,E24,Security: Fireside chat: scaling teams,Security,S51,13:00,14:00,Hall B,50
+E24-S5,E24,Design & UX: Case study: pilot to platform,Design & UX,S07,14:00,15:00,Hall C,50
+E24-S6,E24,Data Engineering: Keynote: where the field goes next,Data Engineering,S113,15:00,16:00,Hall A,50
+E24-S7,E24,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S221,16:00,17:00,Hall B,50
+E24-S8,E24,Security: Panel: lessons from production,Security,S243,17:00,18:00,Hall C,50
+E24-S9,E24,Design & UX: Hands-on lab,Design & UX,S103,18:00,19:00,Hall A,50
+E25-S0,E25,AI & ML: Keynote: where the field goes next,AI & ML,S200,09:00,10:00,Hall A,200
+E25-S1,E25,Data Engineering: Deep dive: building at scale,Data Engineering,S73,10:00,11:00,Hall B,200
+E25-S2,E25,Product Management: Panel: lessons from production,Product Management,S52,11:00,12:00,Hall C,200
+E25-S3,E25,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S162,12:00,13:00,Hall A,200
+E25-S4,E25,AI & ML: Fireside chat: scaling teams,AI & ML,S88,13:00,14:00,Hall B,200
+E25-S5,E25,Data Engineering: Case study: pilot to platform,Data Engineering,S49,14:00,15:00,Hall C,200
+E25-S6,E25,Product Management: Keynote: where the field goes next,Product Management,S68,15:00,16:00,Hall A,200
+E25-S7,E25,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S82,16:00,17:00,Hall B,200
+E25-S8,E25,AI & ML: Panel: lessons from production,AI & ML,S88,17:00,18:00,Hall C,200
+E25-S9,E25,Data Engineering: Hands-on lab,Data Engineering,S153,18:00,19:00,Hall A,200
+E26-S0,E26,Data Engineering: Keynote: where the field goes next,Data Engineering,S265,09:00,10:00,Hall A,200
+E26-S1,E26,Security: Deep dive: building at scale,Security,S299,10:00,11:00,Hall B,200
+E26-S2,E26,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S170,11:00,12:00,Hall C,200
+E26-S3,E26,Design & UX: Hands-on lab,Design & UX,S79,12:00,13:00,Hall A,200
+E26-S4,E26,Data Engineering: Fireside chat: scaling teams,Data Engineering,S57,13:00,14:00,Hall B,200
+E26-S5,E26,Security: Case study: pilot to platform,Security,S139,14:00,15:00,Hall C,200
+E26-S6,E26,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S202,15:00,16:00,Hall A,200
+E26-S7,E26,Design & UX: Deep dive: building at scale,Design & UX,S159,16:00,17:00,Hall B,200
+E26-S8,E26,Data Engineering: Panel: lessons from production,Data Engineering,S41,17:00,18:00,Hall C,200
+E26-S9,E26,Security: Hands-on lab,Security,S219,18:00,19:00,Hall A,200
+E27-S0,E27,Product Management: Keynote: where the field goes next,Product Management,S92,09:00,10:00,Hall A,75
+E27-S1,E27,AI & ML: Deep dive: building at scale,AI & ML,S152,10:00,11:00,Hall B,75
+E27-S2,E27,Product Management: Panel: lessons from production,Product Management,S252,11:00,12:00,Hall C,75
+E27-S3,E27,AI & ML: Hands-on lab,AI & ML,S216,12:00,13:00,Hall A,75
+E27-S4,E27,Product Management: Fireside chat: scaling teams,Product Management,S156,13:00,14:00,Hall B,75
+E27-S5,E27,AI & ML: Case study: pilot to platform,AI & ML,S256,14:00,15:00,Hall C,75
+E27-S6,E27,Product Management: Keynote: where the field goes next,Product Management,S60,15:00,16:00,Hall A,75
+E27-S7,E27,AI & ML: Deep dive: building at scale,AI & ML,S80,16:00,17:00,Hall B,75
+E27-S8,E27,Product Management: Panel: lessons from production,Product Management,S76,17:00,18:00,Hall C,75
+E27-S9,E27,AI & ML: Hands-on lab,AI & ML,S248,18:00,19:00,Hall A,75
+E28-S0,E28,Security: Keynote: where the field goes next,Security,S251,09:00,10:00,Hall A,200
+E28-S1,E28,Data Engineering: Deep dive: building at scale,Data Engineering,S73,10:00,11:00,Hall B,200
+E28-S2,E28,Security: Panel: lessons from production,Security,S59,11:00,12:00,Hall C,200
+E28-S3,E28,Data Engineering: Hands-on lab,Data Engineering,S241,12:00,13:00,Hall A,200
+E28-S4,E28,Security: Fireside chat: scaling teams,Security,S139,13:00,14:00,Hall B,200
+E28-S5,E28,Data Engineering: Case study: pilot to platform,Data Engineering,S193,14:00,15:00,Hall C,200
+E28-S6,E28,Security: Keynote: where the field goes next,Security,S59,15:00,16:00,Hall A,200
+E28-S7,E28,Data Engineering: Deep dive: building at scale,Data Engineering,S169,16:00,17:00,Hall B,200
+E28-S8,E28,Security: Panel: lessons from production,Security,S211,17:00,18:00,Hall C,200
+E28-S9,E28,Data Engineering: Hands-on lab,Data Engineering,S137,18:00,19:00,Hall A,200
+E29-S0,E29,Product Management: Keynote: where the field goes next,Product Management,S244,09:00,10:00,Hall A,50
+E29-S1,E29,Data Engineering: Deep dive: building at scale,Data Engineering,S161,10:00,11:00,Hall B,50
+E29-S2,E29,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S162,11:00,12:00,Hall C,50
+E29-S3,E29,Product Management: Hands-on lab,Product Management,S68,12:00,13:00,Hall A,50
+E29-S4,E29,Data Engineering: Fireside chat: scaling teams,Data Engineering,S201,13:00,14:00,Hall B,50
+E29-S5,E29,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S146,14:00,15:00,Hall C,50
+E29-S6,E29,Product Management: Keynote: where the field goes next,Product Management,S196,15:00,16:00,Hall A,50
+E29-S7,E29,Data Engineering: Deep dive: building at scale,Data Engineering,S185,16:00,17:00,Hall B,50
+E29-S8,E29,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S106,17:00,18:00,Hall C,50
+E29-S9,E29,Product Management: Hands-on lab,Product Management,S116,18:00,19:00,Hall A,50
+E30-S0,E30,AI & ML: Keynote: where the field goes next,AI & ML,S88,09:00,10:00,Hall A,100
+E30-S1,E30,Data Engineering: Deep dive: building at scale,Data Engineering,S113,10:00,11:00,Hall B,100
+E30-S2,E30,AI & ML: Panel: lessons from production,AI & ML,S256,11:00,12:00,Hall C,100
+E30-S3,E30,Data Engineering: Hands-on lab,Data Engineering,S105,12:00,13:00,Hall A,100
+E30-S4,E30,AI & ML: Fireside chat: scaling teams,AI & ML,S32,13:00,14:00,Hall B,100
+E30-S5,E30,Data Engineering: Case study: pilot to platform,Data Engineering,S249,14:00,15:00,Hall C,100
+E30-S6,E30,AI & ML: Keynote: where the field goes next,AI & ML,S64,15:00,16:00,Hall A,100
+E30-S7,E30,Data Engineering: Deep dive: building at scale,Data Engineering,S113,16:00,17:00,Hall B,100
+E30-S8,E30,AI & ML: Panel: lessons from production,AI & ML,S56,17:00,18:00,Hall C,100
+E30-S9,E30,Data Engineering: Hands-on lab,Data Engineering,S177,18:00,19:00,Hall A,100
+E31-S0,E31,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S77,09:00,10:00,Hall A,50
+E31-S1,E31,Security: Deep dive: building at scale,Security,S291,10:00,11:00,Hall B,50
+E31-S2,E31,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S125,11:00,12:00,Hall C,50
+E31-S3,E31,Security: Hands-on lab,Security,S11,12:00,13:00,Hall A,50
+E31-S4,E31,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S165,13:00,14:00,Hall B,50
+E31-S5,E31,Security: Case study: pilot to platform,Security,S67,14:00,15:00,Hall C,50
+E31-S6,E31,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S101,15:00,16:00,Hall A,50
+E31-S7,E31,Security: Deep dive: building at scale,Security,S283,16:00,17:00,Hall B,50
+E31-S8,E31,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S53,17:00,18:00,Hall C,50
+E31-S9,E31,Security: Hands-on lab,Security,S219,18:00,19:00,Hall A,50
+E32-S0,E32,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S205,09:00,10:00,Hall A,150
+E32-S1,E32,Data Engineering: Deep dive: building at scale,Data Engineering,S113,10:00,11:00,Hall B,150
+E32-S2,E32,Product Management: Panel: lessons from production,Product Management,S132,11:00,12:00,Hall C,150
+E32-S3,E32,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S26,12:00,13:00,Hall A,150
+E32-S4,E32,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S141,13:00,14:00,Hall B,150
+E32-S5,E32,Data Engineering: Case study: pilot to platform,Data Engineering,S153,14:00,15:00,Hall C,150
+E32-S6,E32,Product Management: Keynote: where the field goes next,Product Management,S180,15:00,16:00,Hall A,150
+E32-S7,E32,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S234,16:00,17:00,Hall B,150
+E32-S8,E32,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S277,17:00,18:00,Hall C,150
+E32-S9,E32,Data Engineering: Hands-on lab,Data Engineering,S129,18:00,19:00,Hall A,150
+E33-S0,E33,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S266,09:00,10:00,Hall A,50
+E33-S1,E33,Product Management: Deep dive: building at scale,Product Management,S252,10:00,11:00,Hall B,50
+E33-S2,E33,AI & ML: Panel: lessons from production,AI & ML,S88,11:00,12:00,Hall C,50
+E33-S3,E33,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S90,12:00,13:00,Hall A,50
+E33-S4,E33,Product Management: Fireside chat: scaling teams,Product Management,S156,13:00,14:00,Hall B,50
+E33-S5,E33,AI & ML: Case study: pilot to platform,AI & ML,S144,14:00,15:00,Hall C,50
+E33-S6,E33,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S114,15:00,16:00,Hall A,50
+E33-S7,E33,Product Management: Deep dive: building at scale,Product Management,S28,16:00,17:00,Hall B,50
+E33-S8,E33,AI & ML: Panel: lessons from production,AI & ML,S240,17:00,18:00,Hall C,50
+E33-S9,E33,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S154,18:00,19:00,Hall A,50
+E34-S0,E34,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S53,09:00,10:00,Hall A,75
+E34-S1,E34,Product Management: Deep dive: building at scale,Product Management,S252,10:00,11:00,Hall B,75
+E34-S2,E34,Design & UX: Panel: lessons from production,Design & UX,S279,11:00,12:00,Hall C,75
+E34-S3,E34,Leadership & Culture: Hands-on lab,Leadership & Culture,S45,12:00,13:00,Hall A,75
+E34-S4,E34,Product Management: Fireside chat: scaling teams,Product Management,S156,13:00,14:00,Hall B,75
+E34-S5,E34,Design & UX: Case study: pilot to platform,Design & UX,S183,14:00,15:00,Hall C,75
+E34-S6,E34,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S69,15:00,16:00,Hall A,75
+E34-S7,E34,Product Management: Deep dive: building at scale,Product Management,S92,16:00,17:00,Hall B,75
+E34-S8,E34,Design & UX: Panel: lessons from production,Design & UX,S119,17:00,18:00,Hall C,75
+E34-S9,E34,Leadership & Culture: Hands-on lab,Leadership & Culture,S109,18:00,19:00,Hall A,75
+E35-S0,E35,AI & ML: Keynote: where the field goes next,AI & ML,S200,09:00,10:00,Hall A,250
+E35-S1,E35,Product Management: Deep dive: building at scale,Product Management,S04,10:00,11:00,Hall B,250
+E35-S2,E35,AI & ML: Panel: lessons from production,AI & ML,S192,11:00,12:00,Hall C,250
+E35-S3,E35,Product Management: Hands-on lab,Product Management,S156,12:00,13:00,Hall A,250
+E35-S4,E35,AI & ML: Fireside chat: scaling teams,AI & ML,S224,13:00,14:00,Hall B,250
+E35-S5,E35,Product Management: Case study: pilot to platform,Product Management,S292,14:00,15:00,Hall C,250
+E35-S6,E35,AI & ML: Keynote: where the field goes next,AI & ML,S128,15:00,16:00,Hall A,250
+E35-S7,E35,Product Management: Deep dive: building at scale,Product Management,S44,16:00,17:00,Hall B,250
+E35-S8,E35,AI & ML: Panel: lessons from production,AI & ML,S128,17:00,18:00,Hall C,250
+E35-S9,E35,Product Management: Hands-on lab,Product Management,S68,18:00,19:00,Hall A,250
+E36-S0,E36,Data Engineering: Keynote: where the field goes next,Data Engineering,S153,09:00,10:00,Hall A,200
+E36-S1,E36,Design & UX: Deep dive: building at scale,Design & UX,S71,10:00,11:00,Hall B,200
+E36-S2,E36,Data Engineering: Panel: lessons from production,Data Engineering,S01,11:00,12:00,Hall C,200
+E36-S3,E36,Design & UX: Hands-on lab,Design & UX,S167,12:00,13:00,Hall A,200
+E36-S4,E36,Data Engineering: Fireside chat: scaling teams,Data Engineering,S97,13:00,14:00,Hall B,200
+E36-S5,E36,Design & UX: Case study: pilot to platform,Design & UX,S63,14:00,15:00,Hall C,200
+E36-S6,E36,Data Engineering: Keynote: where the field goes next,Data Engineering,S01,15:00,16:00,Hall A,200
+E36-S7,E36,Design & UX: Deep dive: building at scale,Design & UX,S287,16:00,17:00,Hall B,200
+E36-S8,E36,Data Engineering: Panel: lessons from production,Data Engineering,S249,17:00,18:00,Hall C,200
+E36-S9,E36,Design & UX: Hands-on lab,Design & UX,S207,18:00,19:00,Hall A,200
+E37-S0,E37,AI & ML: Keynote: where the field goes next,AI & ML,S112,09:00,10:00,Hall A,150
+E37-S1,E37,Security: Deep dive: building at scale,Security,S187,10:00,11:00,Hall B,150
+E37-S2,E37,Design & UX: Panel: lessons from production,Design & UX,S159,11:00,12:00,Hall C,150
+E37-S3,E37,Leadership & Culture: Hands-on lab,Leadership & Culture,S05,12:00,13:00,Hall A,150
+E37-S4,E37,AI & ML: Fireside chat: scaling teams,AI & ML,S272,13:00,14:00,Hall B,150
+E37-S5,E37,Security: Case study: pilot to platform,Security,S139,14:00,15:00,Hall C,150
+E37-S6,E37,Design & UX: Keynote: where the field goes next,Design & UX,S143,15:00,16:00,Hall A,150
+E37-S7,E37,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S237,16:00,17:00,Hall B,150
+E37-S8,E37,AI & ML: Panel: lessons from production,AI & ML,S216,17:00,18:00,Hall C,150
+E37-S9,E37,Security: Hands-on lab,Security,S155,18:00,19:00,Hall A,150
+E38-S0,E38,AI & ML: Keynote: where the field goes next,AI & ML,S256,09:00,10:00,Hall A,250
+E38-S1,E38,Product Management: Deep dive: building at scale,Product Management,S220,10:00,11:00,Hall B,250
+E38-S2,E38,Data Engineering: Panel: lessons from production,Data Engineering,S169,11:00,12:00,Hall C,250
+E38-S3,E38,Sales & Marketing: Hands-on lab,Sales & Marketing,S206,12:00,13:00,Hall A,250
+E38-S4,E38,AI & ML: Fireside chat: scaling teams,AI & ML,S48,13:00,14:00,Hall B,250
+E38-S5,E38,Product Management: Case study: pilot to platform,Product Management,S276,14:00,15:00,Hall C,250
+E38-S6,E38,Data Engineering: Keynote: where the field goes next,Data Engineering,S265,15:00,16:00,Hall A,250
+E38-S7,E38,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S110,16:00,17:00,Hall B,250
+E38-S8,E38,AI & ML: Panel: lessons from production,AI & ML,S08,17:00,18:00,Hall C,250
+E38-S9,E38,Product Management: Hands-on lab,Product Management,S244,18:00,19:00,Hall A,250
+E39-S0,E39,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S149,09:00,10:00,Hall A,100
+E39-S1,E39,Security: Deep dive: building at scale,Security,S75,10:00,11:00,Hall B,100
+E39-S2,E39,AI & ML: Panel: lessons from production,AI & ML,S296,11:00,12:00,Hall C,100
+E39-S3,E39,Product Management: Hands-on lab,Product Management,S164,12:00,13:00,Hall A,100
+E39-S4,E39,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S61,13:00,14:00,Hall B,100
+E39-S5,E39,Security: Case study: pilot to platform,Security,S187,14:00,15:00,Hall C,100
+E39-S6,E39,AI & ML: Keynote: where the field goes next,AI & ML,S224,15:00,16:00,Hall A,100
+E39-S7,E39,Product Management: Deep dive: building at scale,Product Management,S132,16:00,17:00,Hall B,100
+E39-S8,E39,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S205,17:00,18:00,Hall C,100
+E39-S9,E39,Security: Hands-on lab,Security,S27,18:00,19:00,Hall A,100
+E40-S0,E40,Product Management: Keynote: where the field goes next,Product Management,S84,09:00,10:00,Hall A,50
+E40-S1,E40,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S133,10:00,11:00,Hall B,50
+E40-S2,E40,Data Engineering: Panel: lessons from production,Data Engineering,S33,11:00,12:00,Hall C,50
+E40-S3,E40,AI & ML: Hands-on lab,AI & ML,S56,12:00,13:00,Hall A,50
+E40-S4,E40,Product Management: Fireside chat: scaling teams,Product Management,S156,13:00,14:00,Hall B,50
+E40-S5,E40,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S149,14:00,15:00,Hall C,50
+E40-S6,E40,Data Engineering: Keynote: where the field goes next,Data Engineering,S105,15:00,16:00,Hall A,50
+E40-S7,E40,AI & ML: Deep dive: building at scale,AI & ML,S00,16:00,17:00,Hall B,50
+E40-S8,E40,Product Management: Panel: lessons from production,Product Management,S116,17:00,18:00,Hall C,50
+E40-S9,E40,Leadership & Culture: Hands-on lab,Leadership & Culture,S141,18:00,19:00,Hall A,50
+E41-S0,E41,Design & UX: Keynote: where the field goes next,Design & UX,S295,09:00,10:00,Hall A,75
+E41-S1,E41,Security: Deep dive: building at scale,Security,S115,10:00,11:00,Hall B,75
+E41-S2,E41,Data Engineering: Panel: lessons from production,Data Engineering,S153,11:00,12:00,Hall C,75
+E41-S3,E41,Sales & Marketing: Hands-on lab,Sales & Marketing,S06,12:00,13:00,Hall A,75
+E41-S4,E41,Design & UX: Fireside chat: scaling teams,Design & UX,S55,13:00,14:00,Hall B,75
+E41-S5,E41,Security: Case study: pilot to platform,Security,S187,14:00,15:00,Hall C,75
+E41-S6,E41,Data Engineering: Keynote: where the field goes next,Data Engineering,S145,15:00,16:00,Hall A,75
+E41-S7,E41,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S94,16:00,17:00,Hall B,75
+E41-S8,E41,Design & UX: Panel: lessons from production,Design & UX,S119,17:00,18:00,Hall C,75
+E41-S9,E41,Security: Hands-on lab,Security,S179,18:00,19:00,Hall A,75
+E42-S0,E42,AI & ML: Keynote: where the field goes next,AI & ML,S128,09:00,10:00,Hall A,75
+E42-S1,E42,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S261,10:00,11:00,Hall B,75
+E42-S2,E42,AI & ML: Panel: lessons from production,AI & ML,S64,11:00,12:00,Hall C,75
+E42-S3,E42,Leadership & Culture: Hands-on lab,Leadership & Culture,S253,12:00,13:00,Hall A,75
+E42-S4,E42,AI & ML: Fireside chat: scaling teams,AI & ML,S280,13:00,14:00,Hall B,75
+E42-S5,E42,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S149,14:00,15:00,Hall C,75
+E42-S6,E42,AI & ML: Keynote: where the field goes next,AI & ML,S48,15:00,16:00,Hall A,75
+E42-S7,E42,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S141,16:00,17:00,Hall B,75
+E42-S8,E42,AI & ML: Panel: lessons from production,AI & ML,S272,17:00,18:00,Hall C,75
+E42-S9,E42,Leadership & Culture: Hands-on lab,Leadership & Culture,S157,18:00,19:00,Hall A,75
+E43-S0,E43,Data Engineering: Keynote: where the field goes next,Data Engineering,S185,09:00,10:00,Hall A,150
+E43-S1,E43,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S114,10:00,11:00,Hall B,150
+E43-S2,E43,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S174,11:00,12:00,Hall C,150
+E43-S3,E43,Data Engineering: Hands-on lab,Data Engineering,S89,12:00,13:00,Hall A,150
+E43-S4,E43,Cloud & DevOps: Fireside chat: scaling teams,Cloud & DevOps,S82,13:00,14:00,Hall B,150
+E43-S5,E43,Sales & Marketing: Case study: pilot to platform,Sales & Marketing,S46,14:00,15:00,Hall C,150
+E43-S6,E43,Data Engineering: Keynote: where the field goes next,Data Engineering,S209,15:00,16:00,Hall A,150
+E43-S7,E43,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S274,16:00,17:00,Hall B,150
+E43-S8,E43,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S110,17:00,18:00,Hall C,150
+E43-S9,E43,Data Engineering: Hands-on lab,Data Engineering,S17,18:00,19:00,Hall A,150
+E44-S0,E44,Security: Keynote: where the field goes next,Security,S123,09:00,10:00,Hall A,200
+E44-S1,E44,Design & UX: Deep dive: building at scale,Design & UX,S103,10:00,11:00,Hall B,200
+E44-S2,E44,AI & ML: Panel: lessons from production,AI & ML,S184,11:00,12:00,Hall C,200
+E44-S3,E44,Security: Hands-on lab,Security,S51,12:00,13:00,Hall A,200
+E44-S4,E44,Design & UX: Fireside chat: scaling teams,Design & UX,S239,13:00,14:00,Hall B,200
+E44-S5,E44,AI & ML: Case study: pilot to platform,AI & ML,S16,14:00,15:00,Hall C,200
+E44-S6,E44,Security: Keynote: where the field goes next,Security,S115,15:00,16:00,Hall A,200
+E44-S7,E44,Design & UX: Deep dive: building at scale,Design & UX,S55,16:00,17:00,Hall B,200
+E44-S8,E44,AI & ML: Panel: lessons from production,AI & ML,S264,17:00,18:00,Hall C,200
+E44-S9,E44,Security: Hands-on lab,Security,S139,18:00,19:00,Hall A,200
+E45-S0,E45,Product Management: Keynote: where the field goes next,Product Management,S268,09:00,10:00,Hall A,150
+E45-S1,E45,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S166,10:00,11:00,Hall B,150
+E45-S2,E45,Data Engineering: Panel: lessons from production,Data Engineering,S225,11:00,12:00,Hall C,150
+E45-S3,E45,Product Management: Hands-on lab,Product Management,S268,12:00,13:00,Hall A,150
+E45-S4,E45,Sales & Marketing: Fireside chat: scaling teams,Sales & Marketing,S246,13:00,14:00,Hall B,150
+E45-S5,E45,Data Engineering: Case study: pilot to platform,Data Engineering,S201,14:00,15:00,Hall C,150
+E45-S6,E45,Product Management: Keynote: where the field goes next,Product Management,S236,15:00,16:00,Hall A,150
+E45-S7,E45,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S238,16:00,17:00,Hall B,150
+E45-S8,E45,Data Engineering: Panel: lessons from production,Data Engineering,S201,17:00,18:00,Hall C,150
+E45-S9,E45,Product Management: Hands-on lab,Product Management,S164,18:00,19:00,Hall A,150
+E46-S0,E46,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S150,09:00,10:00,Hall A,50
+E46-S1,E46,Product Management: Deep dive: building at scale,Product Management,S60,10:00,11:00,Hall B,50
+E46-S2,E46,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S174,11:00,12:00,Hall C,50
+E46-S3,E46,Product Management: Hands-on lab,Product Management,S252,12:00,13:00,Hall A,50
+E46-S4,E46,Sales & Marketing: Fireside chat: scaling teams,Sales & Marketing,S254,13:00,14:00,Hall B,50
+E46-S5,E46,Product Management: Case study: pilot to platform,Product Management,S140,14:00,15:00,Hall C,50
+E46-S6,E46,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S142,15:00,16:00,Hall A,50
+E46-S7,E46,Product Management: Deep dive: building at scale,Product Management,S228,16:00,17:00,Hall B,50
+E46-S8,E46,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S294,17:00,18:00,Hall C,50
+E46-S9,E46,Product Management: Hands-on lab,Product Management,S04,18:00,19:00,Hall A,50
+E47-S0,E47,Security: Keynote: where the field goes next,Security,S211,09:00,10:00,Hall A,50
+E47-S1,E47,AI & ML: Deep dive: building at scale,AI & ML,S128,10:00,11:00,Hall B,50
+E47-S2,E47,Design & UX: Panel: lessons from production,Design & UX,S71,11:00,12:00,Hall C,50
+E47-S3,E47,Data Engineering: Hands-on lab,Data Engineering,S97,12:00,13:00,Hall A,50
+E47-S4,E47,Security: Fireside chat: scaling teams,Security,S299,13:00,14:00,Hall B,50
+E47-S5,E47,AI & ML: Case study: pilot to platform,AI & ML,S88,14:00,15:00,Hall C,50
+E47-S6,E47,Design & UX: Keynote: where the field goes next,Design & UX,S151,15:00,16:00,Hall A,50
+E47-S7,E47,Data Engineering: Deep dive: building at scale,Data Engineering,S201,16:00,17:00,Hall B,50
+E47-S8,E47,Security: Panel: lessons from production,Security,S83,17:00,18:00,Hall C,50
+E47-S9,E47,AI & ML: Hands-on lab,AI & ML,S248,18:00,19:00,Hall A,50
+E48-S0,E48,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S22,09:00,10:00,Hall A,200
+E48-S1,E48,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S258,10:00,11:00,Hall B,200
+E48-S2,E48,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S206,11:00,12:00,Hall C,200
+E48-S3,E48,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S242,12:00,13:00,Hall A,200
+E48-S4,E48,Sales & Marketing: Fireside chat: scaling teams,Sales & Marketing,S30,13:00,14:00,Hall B,200
+E48-S5,E48,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S242,14:00,15:00,Hall C,200
+E48-S6,E48,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S86,15:00,16:00,Hall A,200
+E48-S7,E48,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S250,16:00,17:00,Hall B,200
+E48-S8,E48,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S102,17:00,18:00,Hall C,200
+E48-S9,E48,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S210,18:00,19:00,Hall A,200
+E49-S0,E49,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S293,09:00,10:00,Hall A,75
+E49-S1,E49,Design & UX: Deep dive: building at scale,Design & UX,S231,10:00,11:00,Hall B,75
+E49-S2,E49,Security: Panel: lessons from production,Security,S27,11:00,12:00,Hall C,75
+E49-S3,E49,Sales & Marketing: Hands-on lab,Sales & Marketing,S70,12:00,13:00,Hall A,75
+E49-S4,E49,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S37,13:00,14:00,Hall B,75
+E49-S5,E49,Design & UX: Case study: pilot to platform,Design & UX,S287,14:00,15:00,Hall C,75
+E49-S6,E49,Security: Keynote: where the field goes next,Security,S99,15:00,16:00,Hall A,75
+E49-S7,E49,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S150,16:00,17:00,Hall B,75
+E49-S8,E49,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S173,17:00,18:00,Hall C,75
+E49-S9,E49,Design & UX: Hands-on lab,Design & UX,S79,18:00,19:00,Hall A,75
+E50-S0,E50,Data Engineering: Keynote: where the field goes next,Data Engineering,S113,09:00,10:00,Hall A,50
+E50-S1,E50,Security: Deep dive: building at scale,Security,S139,10:00,11:00,Hall B,50
+E50-S2,E50,Design & UX: Panel: lessons from production,Design & UX,S07,11:00,12:00,Hall C,50
+E50-S3,E50,Product Management: Hands-on lab,Product Management,S244,12:00,13:00,Hall A,50
+E50-S4,E50,Data Engineering: Fireside chat: scaling teams,Data Engineering,S273,13:00,14:00,Hall B,50
+E50-S5,E50,Security: Case study: pilot to platform,Security,S211,14:00,15:00,Hall C,50
+E50-S6,E50,Design & UX: Keynote: where the field goes next,Design & UX,S135,15:00,16:00,Hall A,50
+E50-S7,E50,Product Management: Deep dive: building at scale,Product Management,S44,16:00,17:00,Hall B,50
+E50-S8,E50,Data Engineering: Panel: lessons from production,Data Engineering,S97,17:00,18:00,Hall C,50
+E50-S9,E50,Security: Hands-on lab,Security,S131,18:00,19:00,Hall A,50
+E51-S0,E51,AI & ML: Keynote: where the field goes next,AI & ML,S56,09:00,10:00,Hall A,250
+E51-S1,E51,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S222,10:00,11:00,Hall B,250
+E51-S2,E51,AI & ML: Panel: lessons from production,AI & ML,S136,11:00,12:00,Hall C,250
+E51-S3,E51,Sales & Marketing: Hands-on lab,Sales & Marketing,S206,12:00,13:00,Hall A,250
+E51-S4,E51,AI & ML: Fireside chat: scaling teams,AI & ML,S152,13:00,14:00,Hall B,250
+E51-S5,E51,Sales & Marketing: Case study: pilot to platform,Sales & Marketing,S62,14:00,15:00,Hall C,250
+E51-S6,E51,AI & ML: Keynote: where the field goes next,AI & ML,S192,15:00,16:00,Hall A,250
+E51-S7,E51,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S222,16:00,17:00,Hall B,250
+E51-S8,E51,AI & ML: Panel: lessons from production,AI & ML,S128,17:00,18:00,Hall C,250
+E51-S9,E51,Sales & Marketing: Hands-on lab,Sales & Marketing,S198,18:00,19:00,Hall A,250
+E52-S0,E52,Design & UX: Keynote: where the field goes next,Design & UX,S295,09:00,10:00,Hall A,50
+E52-S1,E52,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S74,10:00,11:00,Hall B,50
+E52-S2,E52,Design & UX: Panel: lessons from production,Design & UX,S263,11:00,12:00,Hall C,50
+E52-S3,E52,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S90,12:00,13:00,Hall A,50
+E52-S4,E52,Design & UX: Fireside chat: scaling teams,Design & UX,S15,13:00,14:00,Hall B,50
+E52-S5,E52,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S122,14:00,15:00,Hall C,50
+E52-S6,E52,Design & UX: Keynote: where the field goes next,Design & UX,S247,15:00,16:00,Hall A,50
+E52-S7,E52,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S202,16:00,17:00,Hall B,50
+E52-S8,E52,Design & UX: Panel: lessons from production,Design & UX,S103,17:00,18:00,Hall C,50
+E52-S9,E52,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S290,18:00,19:00,Hall A,50
+E53-S0,E53,Data Engineering: Keynote: where the field goes next,Data Engineering,S297,09:00,10:00,Hall A,50
+E53-S1,E53,Product Management: Deep dive: building at scale,Product Management,S292,10:00,11:00,Hall B,50
+E53-S2,E53,Data Engineering: Panel: lessons from production,Data Engineering,S169,11:00,12:00,Hall C,50
+E53-S3,E53,Product Management: Hands-on lab,Product Management,S204,12:00,13:00,Hall A,50
+E53-S4,E53,Data Engineering: Fireside chat: scaling teams,Data Engineering,S161,13:00,14:00,Hall B,50
+E53-S5,E53,Product Management: Case study: pilot to platform,Product Management,S124,14:00,15:00,Hall C,50
+E53-S6,E53,Data Engineering: Keynote: where the field goes next,Data Engineering,S153,15:00,16:00,Hall A,50
+E53-S7,E53,Product Management: Deep dive: building at scale,Product Management,S20,16:00,17:00,Hall B,50
+E53-S8,E53,Data Engineering: Panel: lessons from production,Data Engineering,S49,17:00,18:00,Hall C,50
+E53-S9,E53,Product Management: Hands-on lab,Product Management,S172,18:00,19:00,Hall A,50
+E54-S0,E54,AI & ML: Keynote: where the field goes next,AI & ML,S120,09:00,10:00,Hall A,50
+E54-S1,E54,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S141,10:00,11:00,Hall B,50
+E54-S2,E54,AI & ML: Panel: lessons from production,AI & ML,S272,11:00,12:00,Hall C,50
+E54-S3,E54,Leadership & Culture: Hands-on lab,Leadership & Culture,S197,12:00,13:00,Hall A,50
+E54-S4,E54,AI & ML: Fireside chat: scaling teams,AI & ML,S16,13:00,14:00,Hall B,50
+E54-S5,E54,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S285,14:00,15:00,Hall C,50
+E54-S6,E54,AI & ML: Keynote: where the field goes next,AI & ML,S256,15:00,16:00,Hall A,50
+E54-S7,E54,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S53,16:00,17:00,Hall B,50
+E54-S8,E54,AI & ML: Panel: lessons from production,AI & ML,S256,17:00,18:00,Hall C,50
+E54-S9,E54,Leadership & Culture: Hands-on lab,Leadership & Culture,S109,18:00,19:00,Hall A,50
+E55-S0,E55,Data Engineering: Keynote: where the field goes next,Data Engineering,S113,09:00,10:00,Hall A,200
+E55-S1,E55,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S173,10:00,11:00,Hall B,200
+E55-S2,E55,Security: Panel: lessons from production,Security,S275,11:00,12:00,Hall C,200
+E55-S3,E55,Design & UX: Hands-on lab,Design & UX,S103,12:00,13:00,Hall A,200
+E55-S4,E55,Data Engineering: Fireside chat: scaling teams,Data Engineering,S169,13:00,14:00,Hall B,200
+E55-S5,E55,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S53,14:00,15:00,Hall C,200
+E55-S6,E55,Security: Keynote: where the field goes next,Security,S27,15:00,16:00,Hall A,200
+E55-S7,E55,Design & UX: Deep dive: building at scale,Design & UX,S183,16:00,17:00,Hall B,200
+E55-S8,E55,Data Engineering: Panel: lessons from production,Data Engineering,S65,17:00,18:00,Hall C,200
+E55-S9,E55,Leadership & Culture: Hands-on lab,Leadership & Culture,S13,18:00,19:00,Hall A,200
+E56-S0,E56,Data Engineering: Keynote: where the field goes next,Data Engineering,S01,09:00,10:00,Hall A,250
+E56-S1,E56,Design & UX: Deep dive: building at scale,Design & UX,S111,10:00,11:00,Hall B,250
+E56-S2,E56,Data Engineering: Panel: lessons from production,Data Engineering,S73,11:00,12:00,Hall C,250
+E56-S3,E56,Design & UX: Hands-on lab,Design & UX,S287,12:00,13:00,Hall A,250
+E56-S4,E56,Data Engineering: Fireside chat: scaling teams,Data Engineering,S145,13:00,14:00,Hall B,250
+E56-S5,E56,Design & UX: Case study: pilot to platform,Design & UX,S143,14:00,15:00,Hall C,250
+E56-S6,E56,Data Engineering: Keynote: where the field goes next,Data Engineering,S41,15:00,16:00,Hall A,250
+E56-S7,E56,Design & UX: Deep dive: building at scale,Design & UX,S31,16:00,17:00,Hall B,250
+E56-S8,E56,Data Engineering: Panel: lessons from production,Data Engineering,S89,17:00,18:00,Hall C,250
+E56-S9,E56,Design & UX: Hands-on lab,Design & UX,S247,18:00,19:00,Hall A,250
+E57-S0,E57,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S186,09:00,10:00,Hall A,100
+E57-S1,E57,Design & UX: Deep dive: building at scale,Design & UX,S55,10:00,11:00,Hall B,100
+E57-S2,E57,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S10,11:00,12:00,Hall C,100
+E57-S3,E57,Design & UX: Hands-on lab,Design & UX,S79,12:00,13:00,Hall A,100
+E57-S4,E57,Cloud & DevOps: Fireside chat: scaling teams,Cloud & DevOps,S82,13:00,14:00,Hall B,100
+E57-S5,E57,Design & UX: Case study: pilot to platform,Design & UX,S287,14:00,15:00,Hall C,100
+E57-S6,E57,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S50,15:00,16:00,Hall A,100
+E57-S7,E57,Design & UX: Deep dive: building at scale,Design & UX,S231,16:00,17:00,Hall B,100
+E57-S8,E57,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S114,17:00,18:00,Hall C,100
+E57-S9,E57,Design & UX: Hands-on lab,Design & UX,S95,18:00,19:00,Hall A,100
+E58-S0,E58,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S58,09:00,10:00,Hall A,50
+E58-S1,E58,Design & UX: Deep dive: building at scale,Design & UX,S191,10:00,11:00,Hall B,50
+E58-S2,E58,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S210,11:00,12:00,Hall C,50
+E58-S3,E58,Design & UX: Hands-on lab,Design & UX,S151,12:00,13:00,Hall A,50
+E58-S4,E58,Cloud & DevOps: Fireside chat: scaling teams,Cloud & DevOps,S290,13:00,14:00,Hall B,50
+E58-S5,E58,Design & UX: Case study: pilot to platform,Design & UX,S271,14:00,15:00,Hall C,50
+E58-S6,E58,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S234,15:00,16:00,Hall A,50
+E58-S7,E58,Design & UX: Deep dive: building at scale,Design & UX,S167,16:00,17:00,Hall B,50
+E58-S8,E58,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S154,17:00,18:00,Hall C,50
+E58-S9,E58,Design & UX: Hands-on lab,Design & UX,S199,18:00,19:00,Hall A,50
+E59-S0,E59,Data Engineering: Keynote: where the field goes next,Data Engineering,S177,09:00,10:00,Hall A,250
+E59-S1,E59,Design & UX: Deep dive: building at scale,Design & UX,S47,10:00,11:00,Hall B,250
+E59-S2,E59,Product Management: Panel: lessons from production,Product Management,S196,11:00,12:00,Hall C,250
+E59-S3,E59,Sales & Marketing: Hands-on lab,Sales & Marketing,S78,12:00,13:00,Hall A,250
+E59-S4,E59,Data Engineering: Fireside chat: scaling teams,Data Engineering,S225,13:00,14:00,Hall B,250
+E59-S5,E59,Design & UX: Case study: pilot to platform,Design & UX,S07,14:00,15:00,Hall C,250
+E59-S6,E59,Product Management: Keynote: where the field goes next,Product Management,S12,15:00,16:00,Hall A,250
+E59-S7,E59,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S174,16:00,17:00,Hall B,250
+E59-S8,E59,Data Engineering: Panel: lessons from production,Data Engineering,S233,17:00,18:00,Hall C,250
+E59-S9,E59,Design & UX: Hands-on lab,Design & UX,S167,18:00,19:00,Hall A,250
+E60-S0,E60,Security: Keynote: where the field goes next,Security,S51,09:00,10:00,Hall A,50
+E60-S1,E60,Design & UX: Deep dive: building at scale,Design & UX,S95,10:00,11:00,Hall B,50
+E60-S2,E60,Security: Panel: lessons from production,Security,S131,11:00,12:00,Hall C,50
+E60-S3,E60,Design & UX: Hands-on lab,Design & UX,S71,12:00,13:00,Hall A,50
+E60-S4,E60,Security: Fireside chat: scaling teams,Security,S291,13:00,14:00,Hall B,50
+E60-S5,E60,Design & UX: Case study: pilot to platform,Design & UX,S135,14:00,15:00,Hall C,50
+E60-S6,E60,Security: Keynote: where the field goes next,Security,S267,15:00,16:00,Hall A,50
+E60-S7,E60,Design & UX: Deep dive: building at scale,Design & UX,S31,16:00,17:00,Hall B,50
+E60-S8,E60,Security: Panel: lessons from production,Security,S139,17:00,18:00,Hall C,50
+E60-S9,E60,Design & UX: Hands-on lab,Design & UX,S255,18:00,19:00,Hall A,50
+E61-S0,E61,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S86,09:00,10:00,Hall A,200
+E61-S1,E61,AI & ML: Deep dive: building at scale,AI & ML,S248,10:00,11:00,Hall B,200
+E61-S2,E61,Data Engineering: Panel: lessons from production,Data Engineering,S225,11:00,12:00,Hall C,200
+E61-S3,E61,Sales & Marketing: Hands-on lab,Sales & Marketing,S182,12:00,13:00,Hall A,200
+E61-S4,E61,AI & ML: Fireside chat: scaling teams,AI & ML,S08,13:00,14:00,Hall B,200
+E61-S5,E61,Data Engineering: Case study: pilot to platform,Data Engineering,S273,14:00,15:00,Hall C,200
+E61-S6,E61,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S142,15:00,16:00,Hall A,200
+E61-S7,E61,AI & ML: Deep dive: building at scale,AI & ML,S184,16:00,17:00,Hall B,200
+E61-S8,E61,Data Engineering: Panel: lessons from production,Data Engineering,S209,17:00,18:00,Hall C,200
+E61-S9,E61,Sales & Marketing: Hands-on lab,Sales & Marketing,S150,18:00,19:00,Hall A,200
+E62-S0,E62,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S50,09:00,10:00,Hall A,100
+E62-S1,E62,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S181,10:00,11:00,Hall B,100
+E62-S2,E62,Security: Panel: lessons from production,Security,S179,11:00,12:00,Hall C,100
+E62-S3,E62,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S26,12:00,13:00,Hall A,100
+E62-S4,E62,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S61,13:00,14:00,Hall B,100
+E62-S5,E62,Security: Case study: pilot to platform,Security,S67,14:00,15:00,Hall C,100
+E62-S6,E62,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S106,15:00,16:00,Hall A,100
+E62-S7,E62,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S165,16:00,17:00,Hall B,100
+E62-S8,E62,Security: Panel: lessons from production,Security,S187,17:00,18:00,Hall C,100
+E62-S9,E62,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S34,18:00,19:00,Hall A,100
+E63-S0,E63,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S253,09:00,10:00,Hall A,200
+E63-S1,E63,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S238,10:00,11:00,Hall B,200
+E63-S2,E63,Security: Panel: lessons from production,Security,S27,11:00,12:00,Hall C,200
+E63-S3,E63,Design & UX: Hands-on lab,Design & UX,S55,12:00,13:00,Hall A,200
+E63-S4,E63,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S253,13:00,14:00,Hall B,200
+E63-S5,E63,Sales & Marketing: Case study: pilot to platform,Sales & Marketing,S126,14:00,15:00,Hall C,200
+E63-S6,E63,Security: Keynote: where the field goes next,Security,S131,15:00,16:00,Hall A,200
+E63-S7,E63,Design & UX: Deep dive: building at scale,Design & UX,S143,16:00,17:00,Hall B,200
+E63-S8,E63,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S293,17:00,18:00,Hall C,200
+E63-S9,E63,Sales & Marketing: Hands-on lab,Sales & Marketing,S46,18:00,19:00,Hall A,200
+E64-S0,E64,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S277,09:00,10:00,Hall A,250
+E64-S1,E64,Product Management: Deep dive: building at scale,Product Management,S68,10:00,11:00,Hall B,250
+E64-S2,E64,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S269,11:00,12:00,Hall C,250
+E64-S3,E64,Product Management: Hands-on lab,Product Management,S140,12:00,13:00,Hall A,250
+E64-S4,E64,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S229,13:00,14:00,Hall B,250
+E64-S5,E64,Product Management: Case study: pilot to platform,Product Management,S28,14:00,15:00,Hall C,250
+E64-S6,E64,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S109,15:00,16:00,Hall A,250
+E64-S7,E64,Product Management: Deep dive: building at scale,Product Management,S52,16:00,17:00,Hall B,250
+E64-S8,E64,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S173,17:00,18:00,Hall C,250
+E64-S9,E64,Product Management: Hands-on lab,Product Management,S04,18:00,19:00,Hall A,250
+E65-S0,E65,AI & ML: Keynote: where the field goes next,AI & ML,S112,09:00,10:00,Hall A,75
+E65-S1,E65,Data Engineering: Deep dive: building at scale,Data Engineering,S153,10:00,11:00,Hall B,75
+E65-S2,E65,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S141,11:00,12:00,Hall C,75
+E65-S3,E65,Product Management: Hands-on lab,Product Management,S244,12:00,13:00,Hall A,75
+E65-S4,E65,AI & ML: Fireside chat: scaling teams,AI & ML,S184,13:00,14:00,Hall B,75
+E65-S5,E65,Data Engineering: Case study: pilot to platform,Data Engineering,S241,14:00,15:00,Hall C,75
+E65-S6,E65,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S149,15:00,16:00,Hall A,75
+E65-S7,E65,Product Management: Deep dive: building at scale,Product Management,S108,16:00,17:00,Hall B,75
+E65-S8,E65,AI & ML: Panel: lessons from production,AI & ML,S88,17:00,18:00,Hall C,75
+E65-S9,E65,Data Engineering: Hands-on lab,Data Engineering,S209,18:00,19:00,Hall A,75
+E66-S0,E66,Design & UX: Keynote: where the field goes next,Design & UX,S279,09:00,10:00,Hall A,150
+E66-S1,E66,AI & ML: Deep dive: building at scale,AI & ML,S296,10:00,11:00,Hall B,150
+E66-S2,E66,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S66,11:00,12:00,Hall C,150
+E66-S3,E66,Security: Hands-on lab,Security,S131,12:00,13:00,Hall A,150
+E66-S4,E66,Design & UX: Fireside chat: scaling teams,Design & UX,S183,13:00,14:00,Hall B,150
+E66-S5,E66,AI & ML: Case study: pilot to platform,AI & ML,S272,14:00,15:00,Hall C,150
+E66-S6,E66,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S90,15:00,16:00,Hall A,150
+E66-S7,E66,Security: Deep dive: building at scale,Security,S235,16:00,17:00,Hall B,150
+E66-S8,E66,Design & UX: Panel: lessons from production,Design & UX,S255,17:00,18:00,Hall C,150
+E66-S9,E66,AI & ML: Hands-on lab,AI & ML,S48,18:00,19:00,Hall A,150
+E67-S0,E67,Product Management: Keynote: where the field goes next,Product Management,S92,09:00,10:00,Hall A,200
+E67-S1,E67,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S134,10:00,11:00,Hall B,200
+E67-S2,E67,Design & UX: Panel: lessons from production,Design & UX,S255,11:00,12:00,Hall C,200
+E67-S3,E67,Product Management: Hands-on lab,Product Management,S276,12:00,13:00,Hall A,200
+E67-S4,E67,Sales & Marketing: Fireside chat: scaling teams,Sales & Marketing,S54,13:00,14:00,Hall B,200
+E67-S5,E67,Design & UX: Case study: pilot to platform,Design & UX,S55,14:00,15:00,Hall C,200
+E67-S6,E67,Product Management: Keynote: where the field goes next,Product Management,S116,15:00,16:00,Hall A,200
+E67-S7,E67,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S22,16:00,17:00,Hall B,200
+E67-S8,E67,Design & UX: Panel: lessons from production,Design & UX,S159,17:00,18:00,Hall C,200
+E67-S9,E67,Product Management: Hands-on lab,Product Management,S76,18:00,19:00,Hall A,200
+E68-S0,E68,Design & UX: Keynote: where the field goes next,Design & UX,S119,09:00,10:00,Hall A,50
+E68-S1,E68,Data Engineering: Deep dive: building at scale,Data Engineering,S01,10:00,11:00,Hall B,50
+E68-S2,E68,Security: Panel: lessons from production,Security,S67,11:00,12:00,Hall C,50
+E68-S3,E68,Design & UX: Hands-on lab,Design & UX,S39,12:00,13:00,Hall A,50
+E68-S4,E68,Data Engineering: Fireside chat: scaling teams,Data Engineering,S65,13:00,14:00,Hall B,50
+E68-S5,E68,Security: Case study: pilot to platform,Security,S131,14:00,15:00,Hall C,50
+E68-S6,E68,Design & UX: Keynote: where the field goes next,Design & UX,S71,15:00,16:00,Hall A,50
+E68-S7,E68,Data Engineering: Deep dive: building at scale,Data Engineering,S233,16:00,17:00,Hall B,50
+E68-S8,E68,Security: Panel: lessons from production,Security,S139,17:00,18:00,Hall C,50
+E68-S9,E68,Design & UX: Hands-on lab,Design & UX,S63,18:00,19:00,Hall A,50
+E69-S0,E69,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S190,09:00,10:00,Hall A,200
+E69-S1,E69,Product Management: Deep dive: building at scale,Product Management,S252,10:00,11:00,Hall B,200
+E69-S2,E69,Security: Panel: lessons from production,Security,S147,11:00,12:00,Hall C,200
+E69-S3,E69,Leadership & Culture: Hands-on lab,Leadership & Culture,S293,12:00,13:00,Hall A,200
+E69-S4,E69,Sales & Marketing: Fireside chat: scaling teams,Sales & Marketing,S110,13:00,14:00,Hall B,200
+E69-S5,E69,Product Management: Case study: pilot to platform,Product Management,S140,14:00,15:00,Hall C,200
+E69-S6,E69,Security: Keynote: where the field goes next,Security,S131,15:00,16:00,Hall A,200
+E69-S7,E69,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S293,16:00,17:00,Hall B,200
+E69-S8,E69,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S214,17:00,18:00,Hall C,200
+E69-S9,E69,Product Management: Hands-on lab,Product Management,S172,18:00,19:00,Hall A,200
+E70-S0,E70,AI & ML: Keynote: where the field goes next,AI & ML,S104,09:00,10:00,Hall A,200
+E70-S1,E70,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S21,10:00,11:00,Hall B,200
+E70-S2,E70,Product Management: Panel: lessons from production,Product Management,S268,11:00,12:00,Hall C,200
+E70-S3,E70,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S34,12:00,13:00,Hall A,200
+E70-S4,E70,AI & ML: Fireside chat: scaling teams,AI & ML,S216,13:00,14:00,Hall B,200
+E70-S5,E70,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S149,14:00,15:00,Hall C,200
+E70-S6,E70,Product Management: Keynote: where the field goes next,Product Management,S204,15:00,16:00,Hall A,200
+E70-S7,E70,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S282,16:00,17:00,Hall B,200
+E70-S8,E70,AI & ML: Panel: lessons from production,AI & ML,S56,17:00,18:00,Hall C,200
+E70-S9,E70,Leadership & Culture: Hands-on lab,Leadership & Culture,S29,18:00,19:00,Hall A,200
+E71-S0,E71,Data Engineering: Keynote: where the field goes next,Data Engineering,S113,09:00,10:00,Hall A,200
+E71-S1,E71,Security: Deep dive: building at scale,Security,S171,10:00,11:00,Hall B,200
+E71-S2,E71,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S22,11:00,12:00,Hall C,200
+E71-S3,E71,Leadership & Culture: Hands-on lab,Leadership & Culture,S245,12:00,13:00,Hall A,200
+E71-S4,E71,Data Engineering: Fireside chat: scaling teams,Data Engineering,S185,13:00,14:00,Hall B,200
+E71-S5,E71,Security: Case study: pilot to platform,Security,S299,14:00,15:00,Hall C,200
+E71-S6,E71,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S86,15:00,16:00,Hall A,200
+E71-S7,E71,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S269,16:00,17:00,Hall B,200
+E71-S8,E71,Data Engineering: Panel: lessons from production,Data Engineering,S113,17:00,18:00,Hall C,200
+E71-S9,E71,Security: Hands-on lab,Security,S35,18:00,19:00,Hall A,200
+E72-S0,E72,Security: Keynote: where the field goes next,Security,S251,09:00,10:00,Hall A,50
+E72-S1,E72,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S21,10:00,11:00,Hall B,50
+E72-S2,E72,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S218,11:00,12:00,Hall C,50
+E72-S3,E72,Security: Hands-on lab,Security,S59,12:00,13:00,Hall A,50
+E72-S4,E72,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S197,13:00,14:00,Hall B,50
+E72-S5,E72,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S82,14:00,15:00,Hall C,50
+E72-S6,E72,Security: Keynote: where the field goes next,Security,S27,15:00,16:00,Hall A,50
+E72-S7,E72,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S261,16:00,17:00,Hall B,50
+E72-S8,E72,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S106,17:00,18:00,Hall C,50
+E72-S9,E72,Security: Hands-on lab,Security,S195,18:00,19:00,Hall A,50
+E73-S0,E73,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S10,09:00,10:00,Hall A,100
+E73-S1,E73,Security: Deep dive: building at scale,Security,S283,10:00,11:00,Hall B,100
+E73-S2,E73,AI & ML: Panel: lessons from production,AI & ML,S184,11:00,12:00,Hall C,100
+E73-S3,E73,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S122,12:00,13:00,Hall A,100
+E73-S4,E73,Security: Fireside chat: scaling teams,Security,S275,13:00,14:00,Hall B,100
+E73-S5,E73,AI & ML: Case study: pilot to platform,AI & ML,S120,14:00,15:00,Hall C,100
+E73-S6,E73,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S98,15:00,16:00,Hall A,100
+E73-S7,E73,Security: Deep dive: building at scale,Security,S83,16:00,17:00,Hall B,100
+E73-S8,E73,AI & ML: Panel: lessons from production,AI & ML,S192,17:00,18:00,Hall C,100
+E73-S9,E73,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S130,18:00,19:00,Hall A,100
+E74-S0,E74,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S173,09:00,10:00,Hall A,100
+E74-S1,E74,Design & UX: Deep dive: building at scale,Design & UX,S239,10:00,11:00,Hall B,100
+E74-S2,E74,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S197,11:00,12:00,Hall C,100
+E74-S3,E74,Design & UX: Hands-on lab,Design & UX,S207,12:00,13:00,Hall A,100
+E74-S4,E74,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S181,13:00,14:00,Hall B,100
+E74-S5,E74,Design & UX: Case study: pilot to platform,Design & UX,S239,14:00,15:00,Hall C,100
+E74-S6,E74,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S213,15:00,16:00,Hall A,100
+E74-S7,E74,Design & UX: Deep dive: building at scale,Design & UX,S247,16:00,17:00,Hall B,100
+E74-S8,E74,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S189,17:00,18:00,Hall C,100
+E74-S9,E74,Design & UX: Hands-on lab,Design & UX,S07,18:00,19:00,Hall A,100
+E75-S0,E75,AI & ML: Keynote: where the field goes next,AI & ML,S272,09:00,10:00,Hall A,50
+E75-S1,E75,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S70,10:00,11:00,Hall B,50
+E75-S2,E75,Security: Panel: lessons from production,Security,S219,11:00,12:00,Hall C,50
+E75-S3,E75,AI & ML: Hands-on lab,AI & ML,S192,12:00,13:00,Hall A,50
+E75-S4,E75,Sales & Marketing: Fireside chat: scaling teams,Sales & Marketing,S198,13:00,14:00,Hall B,50
+E75-S5,E75,Security: Case study: pilot to platform,Security,S131,14:00,15:00,Hall C,50
+E75-S6,E75,AI & ML: Keynote: where the field goes next,AI & ML,S136,15:00,16:00,Hall A,50
+E75-S7,E75,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S38,16:00,17:00,Hall B,50
+E75-S8,E75,Security: Panel: lessons from production,Security,S75,17:00,18:00,Hall C,50
+E75-S9,E75,AI & ML: Hands-on lab,AI & ML,S16,18:00,19:00,Hall A,50
+E76-S0,E76,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S274,09:00,10:00,Hall A,75
+E76-S1,E76,Product Management: Deep dive: building at scale,Product Management,S276,10:00,11:00,Hall B,75
+E76-S2,E76,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S34,11:00,12:00,Hall C,75
+E76-S3,E76,Product Management: Hands-on lab,Product Management,S252,12:00,13:00,Hall A,75
+E76-S4,E76,Cloud & DevOps: Fireside chat: scaling teams,Cloud & DevOps,S202,13:00,14:00,Hall B,75
+E76-S5,E76,Product Management: Case study: pilot to platform,Product Management,S92,14:00,15:00,Hall C,75
+E76-S6,E76,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S42,15:00,16:00,Hall A,75
+E76-S7,E76,Product Management: Deep dive: building at scale,Product Management,S188,16:00,17:00,Hall B,75
+E76-S8,E76,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S10,17:00,18:00,Hall C,75
+E76-S9,E76,Product Management: Hands-on lab,Product Management,S44,18:00,19:00,Hall A,75
+E77-S0,E77,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S29,09:00,10:00,Hall A,100
+E77-S1,E77,AI & ML: Deep dive: building at scale,AI & ML,S40,10:00,11:00,Hall B,100
+E77-S2,E77,Product Management: Panel: lessons from production,Product Management,S04,11:00,12:00,Hall C,100
+E77-S3,E77,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S98,12:00,13:00,Hall A,100
+E77-S4,E77,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S237,13:00,14:00,Hall B,100
+E77-S5,E77,AI & ML: Case study: pilot to platform,AI & ML,S80,14:00,15:00,Hall C,100
+E77-S6,E77,Product Management: Keynote: where the field goes next,Product Management,S76,15:00,16:00,Hall A,100
+E77-S7,E77,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S298,16:00,17:00,Hall B,100
+E77-S8,E77,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S141,17:00,18:00,Hall C,100
+E77-S9,E77,AI & ML: Hands-on lab,AI & ML,S00,18:00,19:00,Hall A,100
+E78-S0,E78,Security: Keynote: where the field goes next,Security,S179,09:00,10:00,Hall A,250
+E78-S1,E78,AI & ML: Deep dive: building at scale,AI & ML,S160,10:00,11:00,Hall B,250
+E78-S2,E78,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S125,11:00,12:00,Hall C,250
+E78-S3,E78,Security: Hands-on lab,Security,S259,12:00,13:00,Hall A,250
+E78-S4,E78,AI & ML: Fireside chat: scaling teams,AI & ML,S200,13:00,14:00,Hall B,250
+E78-S5,E78,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S05,14:00,15:00,Hall C,250
+E78-S6,E78,Security: Keynote: where the field goes next,Security,S115,15:00,16:00,Hall A,250
+E78-S7,E78,AI & ML: Deep dive: building at scale,AI & ML,S168,16:00,17:00,Hall B,250
+E78-S8,E78,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S197,17:00,18:00,Hall C,250
+E78-S9,E78,Security: Hands-on lab,Security,S115,18:00,19:00,Hall A,250
+E79-S0,E79,Product Management: Keynote: where the field goes next,Product Management,S132,09:00,10:00,Hall A,75
+E79-S1,E79,AI & ML: Deep dive: building at scale,AI & ML,S64,10:00,11:00,Hall B,75
+E79-S2,E79,Design & UX: Panel: lessons from production,Design & UX,S183,11:00,12:00,Hall C,75
+E79-S3,E79,Data Engineering: Hands-on lab,Data Engineering,S65,12:00,13:00,Hall A,75
+E79-S4,E79,Product Management: Fireside chat: scaling teams,Product Management,S148,13:00,14:00,Hall B,75
+E79-S5,E79,AI & ML: Case study: pilot to platform,AI & ML,S240,14:00,15:00,Hall C,75
+E79-S6,E79,Design & UX: Keynote: where the field goes next,Design & UX,S271,15:00,16:00,Hall A,75
+E79-S7,E79,Data Engineering: Deep dive: building at scale,Data Engineering,S137,16:00,17:00,Hall B,75
+E79-S8,E79,Product Management: Panel: lessons from production,Product Management,S60,17:00,18:00,Hall C,75
+E79-S9,E79,AI & ML: Hands-on lab,AI & ML,S08,18:00,19:00,Hall A,75
+E80-S0,E80,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S254,09:00,10:00,Hall A,50
+E80-S1,E80,Design & UX: Deep dive: building at scale,Design & UX,S127,10:00,11:00,Hall B,50
+E80-S2,E80,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S53,11:00,12:00,Hall C,50
+E80-S3,E80,Sales & Marketing: Hands-on lab,Sales & Marketing,S246,12:00,13:00,Hall A,50
+E80-S4,E80,Design & UX: Fireside chat: scaling teams,Design & UX,S143,13:00,14:00,Hall B,50
+E80-S5,E80,Leadership & Culture: Case study: pilot to platform,Leadership & Culture,S205,14:00,15:00,Hall C,50
+E80-S6,E80,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S22,15:00,16:00,Hall A,50
+E80-S7,E80,Design & UX: Deep dive: building at scale,Design & UX,S287,16:00,17:00,Hall B,50
+E80-S8,E80,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S93,17:00,18:00,Hall C,50
+E80-S9,E80,Sales & Marketing: Hands-on lab,Sales & Marketing,S230,18:00,19:00,Hall A,50
+E81-S0,E81,Product Management: Keynote: where the field goes next,Product Management,S84,09:00,10:00,Hall A,50
+E81-S1,E81,AI & ML: Deep dive: building at scale,AI & ML,S48,10:00,11:00,Hall B,50
+E81-S2,E81,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S126,11:00,12:00,Hall C,50
+E81-S3,E81,Leadership & Culture: Hands-on lab,Leadership & Culture,S21,12:00,13:00,Hall A,50
+E81-S4,E81,Product Management: Fireside chat: scaling teams,Product Management,S148,13:00,14:00,Hall B,50
+E81-S5,E81,AI & ML: Case study: pilot to platform,AI & ML,S136,14:00,15:00,Hall C,50
+E81-S6,E81,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S22,15:00,16:00,Hall A,50
+E81-S7,E81,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S133,16:00,17:00,Hall B,50
+E81-S8,E81,Product Management: Panel: lessons from production,Product Management,S172,17:00,18:00,Hall C,50
+E81-S9,E81,AI & ML: Hands-on lab,AI & ML,S160,18:00,19:00,Hall A,50
+E82-S0,E82,Product Management: Keynote: where the field goes next,Product Management,S20,09:00,10:00,Hall A,50
+E82-S1,E82,Security: Deep dive: building at scale,Security,S203,10:00,11:00,Hall B,50
+E82-S2,E82,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S98,11:00,12:00,Hall C,50
+E82-S3,E82,Leadership & Culture: Hands-on lab,Leadership & Culture,S77,12:00,13:00,Hall A,50
+E82-S4,E82,Product Management: Fireside chat: scaling teams,Product Management,S252,13:00,14:00,Hall B,50
+E82-S5,E82,Security: Case study: pilot to platform,Security,S299,14:00,15:00,Hall C,50
+E82-S6,E82,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S34,15:00,16:00,Hall A,50
+E82-S7,E82,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S149,16:00,17:00,Hall B,50
+E82-S8,E82,Product Management: Panel: lessons from production,Product Management,S76,17:00,18:00,Hall C,50
+E82-S9,E82,Security: Hands-on lab,Security,S219,18:00,19:00,Hall A,50
+E83-S0,E83,Data Engineering: Keynote: where the field goes next,Data Engineering,S185,09:00,10:00,Hall A,50
+E83-S1,E83,AI & ML: Deep dive: building at scale,AI & ML,S120,10:00,11:00,Hall B,50
+E83-S2,E83,Data Engineering: Panel: lessons from production,Data Engineering,S225,11:00,12:00,Hall C,50
+E83-S3,E83,AI & ML: Hands-on lab,AI & ML,S208,12:00,13:00,Hall A,50
+E83-S4,E83,Data Engineering: Fireside chat: scaling teams,Data Engineering,S281,13:00,14:00,Hall B,50
+E83-S5,E83,AI & ML: Case study: pilot to platform,AI & ML,S296,14:00,15:00,Hall C,50
+E83-S6,E83,Data Engineering: Keynote: where the field goes next,Data Engineering,S121,15:00,16:00,Hall A,50
+E83-S7,E83,AI & ML: Deep dive: building at scale,AI & ML,S40,16:00,17:00,Hall B,50
+E83-S8,E83,Data Engineering: Panel: lessons from production,Data Engineering,S281,17:00,18:00,Hall C,50
+E83-S9,E83,AI & ML: Hands-on lab,AI & ML,S128,18:00,19:00,Hall A,50
+E84-S0,E84,Product Management: Keynote: where the field goes next,Product Management,S260,09:00,10:00,Hall A,150
+E84-S1,E84,AI & ML: Deep dive: building at scale,AI & ML,S208,10:00,11:00,Hall B,150
+E84-S2,E84,Product Management: Panel: lessons from production,Product Management,S156,11:00,12:00,Hall C,150
+E84-S3,E84,AI & ML: Hands-on lab,AI & ML,S256,12:00,13:00,Hall A,150
+E84-S4,E84,Product Management: Fireside chat: scaling teams,Product Management,S220,13:00,14:00,Hall B,150
+E84-S5,E84,AI & ML: Case study: pilot to platform,AI & ML,S192,14:00,15:00,Hall C,150
+E84-S6,E84,Product Management: Keynote: where the field goes next,Product Management,S156,15:00,16:00,Hall A,150
+E84-S7,E84,AI & ML: Deep dive: building at scale,AI & ML,S64,16:00,17:00,Hall B,150
+E84-S8,E84,Product Management: Panel: lessons from production,Product Management,S60,17:00,18:00,Hall C,150
+E84-S9,E84,AI & ML: Hands-on lab,AI & ML,S192,18:00,19:00,Hall A,150
+E85-S0,E85,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S114,09:00,10:00,Hall A,250
+E85-S1,E85,AI & ML: Deep dive: building at scale,AI & ML,S184,10:00,11:00,Hall B,250
+E85-S2,E85,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S218,11:00,12:00,Hall C,250
+E85-S3,E85,AI & ML: Hands-on lab,AI & ML,S08,12:00,13:00,Hall A,250
+E85-S4,E85,Cloud & DevOps: Fireside chat: scaling teams,Cloud & DevOps,S26,13:00,14:00,Hall B,250
+E85-S5,E85,AI & ML: Case study: pilot to platform,AI & ML,S184,14:00,15:00,Hall C,250
+E85-S6,E85,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S298,15:00,16:00,Hall A,250
+E85-S7,E85,AI & ML: Deep dive: building at scale,AI & ML,S160,16:00,17:00,Hall B,250
+E85-S8,E85,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S202,17:00,18:00,Hall C,250
+E85-S9,E85,AI & ML: Hands-on lab,AI & ML,S80,18:00,19:00,Hall A,250
+E86-S0,E86,Product Management: Keynote: where the field goes next,Product Management,S60,09:00,10:00,Hall A,250
+E86-S1,E86,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S70,10:00,11:00,Hall B,250
+E86-S2,E86,Data Engineering: Panel: lessons from production,Data Engineering,S281,11:00,12:00,Hall C,250
+E86-S3,E86,Security: Hands-on lab,Security,S235,12:00,13:00,Hall A,250
+E86-S4,E86,Product Management: Fireside chat: scaling teams,Product Management,S108,13:00,14:00,Hall B,250
+E86-S5,E86,Sales & Marketing: Case study: pilot to platform,Sales & Marketing,S22,14:00,15:00,Hall C,250
+E86-S6,E86,Data Engineering: Keynote: where the field goes next,Data Engineering,S257,15:00,16:00,Hall A,250
+E86-S7,E86,Security: Deep dive: building at scale,Security,S83,16:00,17:00,Hall B,250
+E86-S8,E86,Product Management: Panel: lessons from production,Product Management,S68,17:00,18:00,Hall C,250
+E86-S9,E86,Sales & Marketing: Hands-on lab,Sales & Marketing,S206,18:00,19:00,Hall A,250
+E87-S0,E87,Product Management: Keynote: where the field goes next,Product Management,S36,09:00,10:00,Hall A,75
+E87-S1,E87,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S61,10:00,11:00,Hall B,75
+E87-S2,E87,Data Engineering: Panel: lessons from production,Data Engineering,S153,11:00,12:00,Hall C,75
+E87-S3,E87,Product Management: Hands-on lab,Product Management,S36,12:00,13:00,Hall A,75
+E87-S4,E87,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S269,13:00,14:00,Hall B,75
+E87-S5,E87,Data Engineering: Case study: pilot to platform,Data Engineering,S297,14:00,15:00,Hall C,75
+E87-S6,E87,Product Management: Keynote: where the field goes next,Product Management,S244,15:00,16:00,Hall A,75
+E87-S7,E87,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S165,16:00,17:00,Hall B,75
+E87-S8,E87,Data Engineering: Panel: lessons from production,Data Engineering,S161,17:00,18:00,Hall C,75
+E87-S9,E87,Product Management: Hands-on lab,Product Management,S76,18:00,19:00,Hall A,75
+E88-S0,E88,AI & ML: Keynote: where the field goes next,AI & ML,S40,09:00,10:00,Hall A,200
+E88-S1,E88,Design & UX: Deep dive: building at scale,Design & UX,S47,10:00,11:00,Hall B,200
+E88-S2,E88,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S46,11:00,12:00,Hall C,200
+E88-S3,E88,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S02,12:00,13:00,Hall A,200
+E88-S4,E88,AI & ML: Fireside chat: scaling teams,AI & ML,S224,13:00,14:00,Hall B,200
+E88-S5,E88,Design & UX: Case study: pilot to platform,Design & UX,S223,14:00,15:00,Hall C,200
+E88-S6,E88,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S214,15:00,16:00,Hall A,200
+E88-S7,E88,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S106,16:00,17:00,Hall B,200
+E88-S8,E88,AI & ML: Panel: lessons from production,AI & ML,S24,17:00,18:00,Hall C,200
+E88-S9,E88,Design & UX: Hands-on lab,Design & UX,S63,18:00,19:00,Hall A,200
+E89-S0,E89,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S246,09:00,10:00,Hall A,200
+E89-S1,E89,Design & UX: Deep dive: building at scale,Design & UX,S271,10:00,11:00,Hall B,200
+E89-S2,E89,Security: Panel: lessons from production,Security,S19,11:00,12:00,Hall C,200
+E89-S3,E89,Sales & Marketing: Hands-on lab,Sales & Marketing,S206,12:00,13:00,Hall A,200
+E89-S4,E89,Design & UX: Fireside chat: scaling teams,Design & UX,S271,13:00,14:00,Hall B,200
+E89-S5,E89,Security: Case study: pilot to platform,Security,S243,14:00,15:00,Hall C,200
+E89-S6,E89,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S78,15:00,16:00,Hall A,200
+E89-S7,E89,Design & UX: Deep dive: building at scale,Design & UX,S199,16:00,17:00,Hall B,200
+E89-S8,E89,Security: Panel: lessons from production,Security,S251,17:00,18:00,Hall C,200
+E89-S9,E89,Sales & Marketing: Hands-on lab,Sales & Marketing,S270,18:00,19:00,Hall A,200
+E90-S0,E90,AI & ML: Keynote: where the field goes next,AI & ML,S200,09:00,10:00,Hall A,150
+E90-S1,E90,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S102,10:00,11:00,Hall B,150
+E90-S2,E90,AI & ML: Panel: lessons from production,AI & ML,S200,11:00,12:00,Hall C,150
+E90-S3,E90,Sales & Marketing: Hands-on lab,Sales & Marketing,S46,12:00,13:00,Hall A,150
+E90-S4,E90,AI & ML: Fireside chat: scaling teams,AI & ML,S24,13:00,14:00,Hall B,150
+E90-S5,E90,Sales & Marketing: Case study: pilot to platform,Sales & Marketing,S06,14:00,15:00,Hall C,150
+E90-S6,E90,AI & ML: Keynote: where the field goes next,AI & ML,S160,15:00,16:00,Hall A,150
+E90-S7,E90,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S14,16:00,17:00,Hall B,150
+E90-S8,E90,AI & ML: Panel: lessons from production,AI & ML,S40,17:00,18:00,Hall C,150
+E90-S9,E90,Sales & Marketing: Hands-on lab,Sales & Marketing,S254,18:00,19:00,Hall A,150
+E91-S0,E91,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S122,09:00,10:00,Hall A,100
+E91-S1,E91,Security: Deep dive: building at scale,Security,S187,10:00,11:00,Hall B,100
+E91-S2,E91,Product Management: Panel: lessons from production,Product Management,S132,11:00,12:00,Hall C,100
+E91-S3,E91,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S10,12:00,13:00,Hall A,100
+E91-S4,E91,Security: Fireside chat: scaling teams,Security,S179,13:00,14:00,Hall B,100
+E91-S5,E91,Product Management: Case study: pilot to platform,Product Management,S28,14:00,15:00,Hall C,100
+E91-S6,E91,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S202,15:00,16:00,Hall A,100
+E91-S7,E91,Security: Deep dive: building at scale,Security,S211,16:00,17:00,Hall B,100
+E91-S8,E91,Product Management: Panel: lessons from production,Product Management,S212,17:00,18:00,Hall C,100
+E91-S9,E91,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S114,18:00,19:00,Hall A,100
+E92-S0,E92,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S141,09:00,10:00,Hall A,150
+E92-S1,E92,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S234,10:00,11:00,Hall B,150
+E92-S2,E92,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S133,11:00,12:00,Hall C,150
+E92-S3,E92,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S282,12:00,13:00,Hall A,150
+E92-S4,E92,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S197,13:00,14:00,Hall B,150
+E92-S5,E92,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S226,14:00,15:00,Hall C,150
+E92-S6,E92,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S197,15:00,16:00,Hall A,150
+E92-S7,E92,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S50,16:00,17:00,Hall B,150
+E92-S8,E92,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S141,17:00,18:00,Hall C,150
+E92-S9,E92,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S194,18:00,19:00,Hall A,150
+E93-S0,E93,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S157,09:00,10:00,Hall A,150
+E93-S1,E93,Product Management: Deep dive: building at scale,Product Management,S180,10:00,11:00,Hall B,150
+E93-S2,E93,Cloud & DevOps: Panel: lessons from production,Cloud & DevOps,S274,11:00,12:00,Hall C,150
+E93-S3,E93,Design & UX: Hands-on lab,Design & UX,S255,12:00,13:00,Hall A,150
+E93-S4,E93,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S61,13:00,14:00,Hall B,150
+E93-S5,E93,Product Management: Case study: pilot to platform,Product Management,S60,14:00,15:00,Hall C,150
+E93-S6,E93,Cloud & DevOps: Keynote: where the field goes next,Cloud & DevOps,S42,15:00,16:00,Hall A,150
+E93-S7,E93,Design & UX: Deep dive: building at scale,Design & UX,S215,16:00,17:00,Hall B,150
+E93-S8,E93,Leadership & Culture: Panel: lessons from production,Leadership & Culture,S149,17:00,18:00,Hall C,150
+E93-S9,E93,Product Management: Hands-on lab,Product Management,S180,18:00,19:00,Hall A,150
+E94-S0,E94,Security: Keynote: where the field goes next,Security,S259,09:00,10:00,Hall A,75
+E94-S1,E94,Data Engineering: Deep dive: building at scale,Data Engineering,S145,10:00,11:00,Hall B,75
+E94-S2,E94,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S190,11:00,12:00,Hall C,75
+E94-S3,E94,Leadership & Culture: Hands-on lab,Leadership & Culture,S85,12:00,13:00,Hall A,75
+E94-S4,E94,Security: Fireside chat: scaling teams,Security,S251,13:00,14:00,Hall B,75
+E94-S5,E94,Data Engineering: Case study: pilot to platform,Data Engineering,S01,14:00,15:00,Hall C,75
+E94-S6,E94,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S174,15:00,16:00,Hall A,75
+E94-S7,E94,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S237,16:00,17:00,Hall B,75
+E94-S8,E94,Security: Panel: lessons from production,Security,S219,17:00,18:00,Hall C,75
+E94-S9,E94,Data Engineering: Hands-on lab,Data Engineering,S33,18:00,19:00,Hall A,75
+E95-S0,E95,AI & ML: Keynote: where the field goes next,AI & ML,S256,09:00,10:00,Hall A,50
+E95-S1,E95,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S114,10:00,11:00,Hall B,50
+E95-S2,E95,AI & ML: Panel: lessons from production,AI & ML,S152,11:00,12:00,Hall C,50
+E95-S3,E95,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S146,12:00,13:00,Hall A,50
+E95-S4,E95,AI & ML: Fireside chat: scaling teams,AI & ML,S104,13:00,14:00,Hall B,50
+E95-S5,E95,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S98,14:00,15:00,Hall C,50
+E95-S6,E95,AI & ML: Keynote: where the field goes next,AI & ML,S272,15:00,16:00,Hall A,50
+E95-S7,E95,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S202,16:00,17:00,Hall B,50
+E95-S8,E95,AI & ML: Panel: lessons from production,AI & ML,S296,17:00,18:00,Hall C,50
+E95-S9,E95,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S98,18:00,19:00,Hall A,50
+E96-S0,E96,AI & ML: Keynote: where the field goes next,AI & ML,S88,09:00,10:00,Hall A,75
+E96-S1,E96,Product Management: Deep dive: building at scale,Product Management,S156,10:00,11:00,Hall B,75
+E96-S2,E96,Sales & Marketing: Panel: lessons from production,Sales & Marketing,S182,11:00,12:00,Hall C,75
+E96-S3,E96,Security: Hands-on lab,Security,S27,12:00,13:00,Hall A,75
+E96-S4,E96,AI & ML: Fireside chat: scaling teams,AI & ML,S104,13:00,14:00,Hall B,75
+E96-S5,E96,Product Management: Case study: pilot to platform,Product Management,S132,14:00,15:00,Hall C,75
+E96-S6,E96,Sales & Marketing: Keynote: where the field goes next,Sales & Marketing,S30,15:00,16:00,Hall A,75
+E96-S7,E96,Security: Deep dive: building at scale,Security,S179,16:00,17:00,Hall B,75
+E96-S8,E96,AI & ML: Panel: lessons from production,AI & ML,S32,17:00,18:00,Hall C,75
+E96-S9,E96,Product Management: Hands-on lab,Product Management,S252,18:00,19:00,Hall A,75
+E97-S0,E97,Security: Keynote: where the field goes next,Security,S155,09:00,10:00,Hall A,50
+E97-S1,E97,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S50,10:00,11:00,Hall B,50
+E97-S2,E97,Security: Panel: lessons from production,Security,S155,11:00,12:00,Hall C,50
+E97-S3,E97,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S98,12:00,13:00,Hall A,50
+E97-S4,E97,Security: Fireside chat: scaling teams,Security,S131,13:00,14:00,Hall B,50
+E97-S5,E97,Cloud & DevOps: Case study: pilot to platform,Cloud & DevOps,S74,14:00,15:00,Hall C,50
+E97-S6,E97,Security: Keynote: where the field goes next,Security,S131,15:00,16:00,Hall A,50
+E97-S7,E97,Cloud & DevOps: Deep dive: building at scale,Cloud & DevOps,S42,16:00,17:00,Hall B,50
+E97-S8,E97,Security: Panel: lessons from production,Security,S91,17:00,18:00,Hall C,50
+E97-S9,E97,Cloud & DevOps: Hands-on lab,Cloud & DevOps,S114,18:00,19:00,Hall A,50
+E98-S0,E98,Design & UX: Keynote: where the field goes next,Design & UX,S231,09:00,10:00,Hall A,250
+E98-S1,E98,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S269,10:00,11:00,Hall B,250
+E98-S2,E98,Data Engineering: Panel: lessons from production,Data Engineering,S265,11:00,12:00,Hall C,250
+E98-S3,E98,Design & UX: Hands-on lab,Design & UX,S111,12:00,13:00,Hall A,250
+E98-S4,E98,Leadership & Culture: Fireside chat: scaling teams,Leadership & Culture,S109,13:00,14:00,Hall B,250
+E98-S5,E98,Data Engineering: Case study: pilot to platform,Data Engineering,S81,14:00,15:00,Hall C,250
+E98-S6,E98,Design & UX: Keynote: where the field goes next,Design & UX,S151,15:00,16:00,Hall A,250
+E98-S7,E98,Leadership & Culture: Deep dive: building at scale,Leadership & Culture,S285,16:00,17:00,Hall B,250
+E98-S8,E98,Data Engineering: Panel: lessons from production,Data Engineering,S73,17:00,18:00,Hall C,250
+E98-S9,E98,Design & UX: Hands-on lab,Design & UX,S215,18:00,19:00,Hall A,250
+E99-S0,E99,Product Management: Keynote: where the field goes next,Product Management,S76,09:00,10:00,Hall A,100
+E99-S1,E99,Data Engineering: Deep dive: building at scale,Data Engineering,S113,10:00,11:00,Hall B,100
+E99-S2,E99,Product Management: Panel: lessons from production,Product Management,S156,11:00,12:00,Hall C,100
+E99-S3,E99,Data Engineering: Hands-on lab,Data Engineering,S225,12:00,13:00,Hall A,100
+E99-S4,E99,Product Management: Fireside chat: scaling teams,Product Management,S252,13:00,14:00,Hall B,100
+E99-S5,E99,Data Engineering: Case study: pilot to platform,Data Engineering,S193,14:00,15:00,Hall C,100
+E99-S6,E99,Product Management: Keynote: where the field goes next,Product Management,S180,15:00,16:00,Hall A,100
+E99-S7,E99,Data Engineering: Deep dive: building at scale,Data Engineering,S257,16:00,17:00,Hall B,100
+E99-S8,E99,Product Management: Panel: lessons from production,Product Management,S188,17:00,18:00,Hall C,100
+E99-S9,E99,Data Engineering: Hands-on lab,Data Engineering,S33,18:00,19:00,Hall A,100
+E100-S0,E100,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S13,09:00,10:00,Hall A,50
+E100-S1,E100,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S158,10:00,11:00,Hall B,50
+E100-S2,E100,Design & UX: Panel: lessons from production,Design & UX,S07,11:00,12:00,Hall C,50
+E100-S3,E100,Leadership & Culture: Hands-on lab,Leadership & Culture,S205,12:00,13:00,Hall A,50
+E100-S4,E100,Sales & Marketing: Fireside chat: scaling teams,Sales & Marketing,S230,13:00,14:00,Hall B,50
+E100-S5,E100,Design & UX: Case study: pilot to platform,Design & UX,S295,14:00,15:00,Hall C,50
+E100-S6,E100,Leadership & Culture: Keynote: where the field goes next,Leadership & Culture,S05,15:00,16:00,Hall A,50
+E100-S7,E100,Sales & Marketing: Deep dive: building at scale,Sales & Marketing,S182,16:00,17:00,Hall B,50
+E100-S8,E100,Design & UX: Panel: lessons from production,Design & UX,S279,17:00,18:00,Hall C,50
+E100-S9,E100,Leadership & Culture: Hands-on lab,Leadership & Culture,S45,18:00,19:00,Hall A,50

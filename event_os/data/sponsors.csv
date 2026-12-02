@@ -1,0 +1,301 @@
+sponsor_id,event_id,name,topic,tier,amount
+E01-P0,E01,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E01-P1,E01,Lumen Learning,Leadership & Culture,Gold,150000
+E01-P2,E01,Kite Payments,Sales & Marketing,Silver,60000
+E02-P0,E02,Veda Security,Security,Platinum,300000
+E02-P1,E02,Kite Payments,Sales & Marketing,Gold,150000
+E02-P2,E02,Apex Analytics,Data Engineering,Silver,60000
+E03-P0,E03,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E03-P1,E03,Lumen Learning,Leadership & Culture,Gold,150000
+E03-P2,E03,Apex Analytics,Data Engineering,Silver,60000
+E04-P0,E04,Veda Security,Security,Platinum,300000
+E04-P1,E04,Apex Analytics,Data Engineering,Gold,150000
+E04-P2,E04,Lumen Learning,Leadership & Culture,Silver,60000
+E05-P0,E05,Canvas Labs,Design & UX,Platinum,300000
+E05-P1,E05,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E05-P2,E05,Orbit HR,Leadership & Culture,Silver,60000
+E06-P0,E06,Orbit HR,Leadership & Culture,Platinum,300000
+E06-P1,E06,Canvas Labs,Design & UX,Gold,150000
+E06-P2,E06,Kite Payments,Sales & Marketing,Silver,60000
+E07-P0,E07,Apex Analytics,Data Engineering,Platinum,300000
+E07-P1,E07,Orbit HR,Leadership & Culture,Gold,150000
+E07-P2,E07,Canvas Labs,Design & UX,Silver,60000
+E08-P0,E08,Canvas Labs,Design & UX,Platinum,300000
+E08-P1,E08,Veda Security,Security,Gold,150000
+E08-P2,E08,Lumen Learning,Leadership & Culture,Silver,60000
+E09-P0,E09,Kite Payments,Sales & Marketing,Platinum,300000
+E09-P1,E09,Lumen Learning,Leadership & Culture,Gold,150000
+E09-P2,E09,Veda Security,Security,Silver,60000
+E10-P0,E10,Veda Security,Security,Platinum,300000
+E10-P1,E10,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E10-P2,E10,Kite Payments,Sales & Marketing,Silver,60000
+E11-P0,E11,Apex Analytics,Data Engineering,Platinum,300000
+E11-P1,E11,Lumen Learning,Leadership & Culture,Gold,150000
+E11-P2,E11,Kite Payments,Sales & Marketing,Silver,60000
+E12-P0,E12,Orbit HR,Leadership & Culture,Platinum,300000
+E12-P1,E12,Canvas Labs,Design & UX,Gold,150000
+E12-P2,E12,Kite Payments,Sales & Marketing,Silver,60000
+E13-P0,E13,Orbit HR,Leadership & Culture,Platinum,300000
+E13-P1,E13,Canvas Labs,Design & UX,Gold,150000
+E13-P2,E13,Kite Payments,Sales & Marketing,Silver,60000
+E14-P0,E14,Apex Analytics,Data Engineering,Platinum,300000
+E14-P1,E14,Kite Payments,Sales & Marketing,Gold,150000
+E14-P2,E14,Orbit HR,Leadership & Culture,Silver,60000
+E15-P0,E15,Kite Payments,Sales & Marketing,Platinum,300000
+E15-P1,E15,Lumen Learning,Leadership & Culture,Gold,150000
+E15-P2,E15,Orbit HR,Leadership & Culture,Silver,60000
+E16-P0,E16,Lumen Learning,Leadership & Culture,Platinum,300000
+E16-P1,E16,Apex Analytics,Data Engineering,Gold,150000
+E16-P2,E16,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E17-P0,E17,Veda Security,Security,Platinum,300000
+E17-P1,E17,Canvas Labs,Design & UX,Gold,150000
+E17-P2,E17,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E18-P0,E18,Apex Analytics,Data Engineering,Platinum,300000
+E18-P1,E18,Canvas Labs,Design & UX,Gold,150000
+E18-P2,E18,Veda Security,Security,Silver,60000
+E19-P0,E19,Orbit HR,Leadership & Culture,Platinum,300000
+E19-P1,E19,Lumen Learning,Leadership & Culture,Gold,150000
+E19-P2,E19,Canvas Labs,Design & UX,Silver,60000
+E20-P0,E20,Canvas Labs,Design & UX,Platinum,300000
+E20-P1,E20,Kite Payments,Sales & Marketing,Gold,150000
+E20-P2,E20,Veda Security,Security,Silver,60000
+E21-P0,E21,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E21-P1,E21,Orbit HR,Leadership & Culture,Gold,150000
+E21-P2,E21,Apex Analytics,Data Engineering,Silver,60000
+E22-P0,E22,Kite Payments,Sales & Marketing,Platinum,300000
+E22-P1,E22,Lumen Learning,Leadership & Culture,Gold,150000
+E22-P2,E22,Veda Security,Security,Silver,60000
+E23-P0,E23,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E23-P1,E23,Orbit HR,Leadership & Culture,Gold,150000
+E23-P2,E23,Kite Payments,Sales & Marketing,Silver,60000
+E24-P0,E24,Lumen Learning,Leadership & Culture,Platinum,300000
+E24-P1,E24,Canvas Labs,Design & UX,Gold,150000
+E24-P2,E24,Orbit HR,Leadership & Culture,Silver,60000
+E25-P0,E25,Veda Security,Security,Platinum,300000
+E25-P1,E25,Kite Payments,Sales & Marketing,Gold,150000
+E25-P2,E25,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E26-P0,E26,Veda Security,Security,Platinum,300000
+E26-P1,E26,Orbit HR,Leadership & Culture,Gold,150000
+E26-P2,E26,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E27-P0,E27,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E27-P1,E27,Lumen Learning,Leadership & Culture,Gold,150000
+E27-P2,E27,Canvas Labs,Design & UX,Silver,60000
+E28-P0,E28,Apex Analytics,Data Engineering,Platinum,300000
+E28-P1,E28,Orbit HR,Leadership & Culture,Gold,150000
+E28-P2,E28,Veda Security,Security,Silver,60000
+E29-P0,E29,Orbit HR,Leadership & Culture,Platinum,300000
+E29-P1,E29,Apex Analytics,Data Engineering,Gold,150000
+E29-P2,E29,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E30-P0,E30,Veda Security,Security,Platinum,300000
+E30-P1,E30,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E30-P2,E30,Orbit HR,Leadership & Culture,Silver,60000
+E31-P0,E31,Canvas Labs,Design & UX,Platinum,300000
+E31-P1,E31,Veda Security,Security,Gold,150000
+E31-P2,E31,Orbit HR,Leadership & Culture,Silver,60000
+E32-P0,E32,Orbit HR,Leadership & Culture,Platinum,300000
+E32-P1,E32,Kite Payments,Sales & Marketing,Gold,150000
+E32-P2,E32,Apex Analytics,Data Engineering,Silver,60000
+E33-P0,E33,Orbit HR,Leadership & Culture,Platinum,300000
+E33-P1,E33,Veda Security,Security,Gold,150000
+E33-P2,E33,Kite Payments,Sales & Marketing,Silver,60000
+E34-P0,E34,Kite Payments,Sales & Marketing,Platinum,300000
+E34-P1,E34,Apex Analytics,Data Engineering,Gold,150000
+E34-P2,E34,Veda Security,Security,Silver,60000
+E35-P0,E35,Orbit HR,Leadership & Culture,Platinum,300000
+E35-P1,E35,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E35-P2,E35,Canvas Labs,Design & UX,Silver,60000
+E36-P0,E36,Lumen Learning,Leadership & Culture,Platinum,300000
+E36-P1,E36,Apex Analytics,Data Engineering,Gold,150000
+E36-P2,E36,Veda Security,Security,Silver,60000
+E37-P0,E37,Orbit HR,Leadership & Culture,Platinum,300000
+E37-P1,E37,Canvas Labs,Design & UX,Gold,150000
+E37-P2,E37,Veda Security,Security,Silver,60000
+E38-P0,E38,Lumen Learning,Leadership & Culture,Platinum,300000
+E38-P1,E38,Orbit HR,Leadership & Culture,Gold,150000
+E38-P2,E38,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E39-P0,E39,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E39-P1,E39,Canvas Labs,Design & UX,Gold,150000
+E39-P2,E39,Apex Analytics,Data Engineering,Silver,60000
+E40-P0,E40,Apex Analytics,Data Engineering,Platinum,300000
+E40-P1,E40,Kite Payments,Sales & Marketing,Gold,150000
+E40-P2,E40,Lumen Learning,Leadership & Culture,Silver,60000
+E41-P0,E41,Apex Analytics,Data Engineering,Platinum,300000
+E41-P1,E41,Kite Payments,Sales & Marketing,Gold,150000
+E41-P2,E41,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E42-P0,E42,Lumen Learning,Leadership & Culture,Platinum,300000
+E42-P1,E42,Canvas Labs,Design & UX,Gold,150000
+E42-P2,E42,Apex Analytics,Data Engineering,Silver,60000
+E43-P0,E43,Kite Payments,Sales & Marketing,Platinum,300000
+E43-P1,E43,Lumen Learning,Leadership & Culture,Gold,150000
+E43-P2,E43,Orbit HR,Leadership & Culture,Silver,60000
+E44-P0,E44,Kite Payments,Sales & Marketing,Platinum,300000
+E44-P1,E44,Veda Security,Security,Gold,150000
+E44-P2,E44,Canvas Labs,Design & UX,Silver,60000
+E45-P0,E45,Orbit HR,Leadership & Culture,Platinum,300000
+E45-P1,E45,Lumen Learning,Leadership & Culture,Gold,150000
+E45-P2,E45,Apex Analytics,Data Engineering,Silver,60000
+E46-P0,E46,Lumen Learning,Leadership & Culture,Platinum,300000
+E46-P1,E46,Canvas Labs,Design & UX,Gold,150000
+E46-P2,E46,Kite Payments,Sales & Marketing,Silver,60000
+E47-P0,E47,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E47-P1,E47,Veda Security,Security,Gold,150000
+E47-P2,E47,Canvas Labs,Design & UX,Silver,60000
+E48-P0,E48,Kite Payments,Sales & Marketing,Platinum,300000
+E48-P1,E48,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E48-P2,E48,Orbit HR,Leadership & Culture,Silver,60000
+E49-P0,E49,Lumen Learning,Leadership & Culture,Platinum,300000
+E49-P1,E49,Apex Analytics,Data Engineering,Gold,150000
+E49-P2,E49,Orbit HR,Leadership & Culture,Silver,60000
+E50-P0,E50,Veda Security,Security,Platinum,300000
+E50-P1,E50,Orbit HR,Leadership & Culture,Gold,150000
+E50-P2,E50,Canvas Labs,Design & UX,Silver,60000
+E51-P0,E51,Orbit HR,Leadership & Culture,Platinum,300000
+E51-P1,E51,Kite Payments,Sales & Marketing,Gold,150000
+E51-P2,E51,Apex Analytics,Data Engineering,Silver,60000
+E52-P0,E52,Canvas Labs,Design & UX,Platinum,300000
+E52-P1,E52,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E52-P2,E52,Orbit HR,Leadership & Culture,Silver,60000
+E53-P0,E53,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E53-P1,E53,Apex Analytics,Data Engineering,Gold,150000
+E53-P2,E53,Canvas Labs,Design & UX,Silver,60000
+E54-P0,E54,Orbit HR,Leadership & Culture,Platinum,300000
+E54-P1,E54,Canvas Labs,Design & UX,Gold,150000
+E54-P2,E54,Lumen Learning,Leadership & Culture,Silver,60000
+E55-P0,E55,Orbit HR,Leadership & Culture,Platinum,300000
+E55-P1,E55,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E55-P2,E55,Veda Security,Security,Silver,60000
+E56-P0,E56,Canvas Labs,Design & UX,Platinum,300000
+E56-P1,E56,Veda Security,Security,Gold,150000
+E56-P2,E56,Kite Payments,Sales & Marketing,Silver,60000
+E57-P0,E57,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E57-P1,E57,Lumen Learning,Leadership & Culture,Gold,150000
+E57-P2,E57,Orbit HR,Leadership & Culture,Silver,60000
+E58-P0,E58,Lumen Learning,Leadership & Culture,Platinum,300000
+E58-P1,E58,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E58-P2,E58,Apex Analytics,Data Engineering,Silver,60000
+E59-P0,E59,Lumen Learning,Leadership & Culture,Platinum,300000
+E59-P1,E59,Canvas Labs,Design & UX,Gold,150000
+E59-P2,E59,Kite Payments,Sales & Marketing,Silver,60000
+E60-P0,E60,Lumen Learning,Leadership & Culture,Platinum,300000
+E60-P1,E60,Apex Analytics,Data Engineering,Gold,150000
+E60-P2,E60,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E61-P0,E61,Canvas Labs,Design & UX,Platinum,300000
+E61-P1,E61,Kite Payments,Sales & Marketing,Gold,150000
+E61-P2,E61,Veda Security,Security,Silver,60000
+E62-P0,E62,Canvas Labs,Design & UX,Platinum,300000
+E62-P1,E62,Orbit HR,Leadership & Culture,Gold,150000
+E62-P2,E62,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E63-P0,E63,Apex Analytics,Data Engineering,Platinum,300000
+E63-P1,E63,Lumen Learning,Leadership & Culture,Gold,150000
+E63-P2,E63,Veda Security,Security,Silver,60000
+E64-P0,E64,Lumen Learning,Leadership & Culture,Platinum,300000
+E64-P1,E64,Kite Payments,Sales & Marketing,Gold,150000
+E64-P2,E64,Canvas Labs,Design & UX,Silver,60000
+E65-P0,E65,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E65-P1,E65,Lumen Learning,Leadership & Culture,Gold,150000
+E65-P2,E65,Kite Payments,Sales & Marketing,Silver,60000
+E66-P0,E66,Lumen Learning,Leadership & Culture,Platinum,300000
+E66-P1,E66,Orbit HR,Leadership & Culture,Gold,150000
+E66-P2,E66,Kite Payments,Sales & Marketing,Silver,60000
+E67-P0,E67,Kite Payments,Sales & Marketing,Platinum,300000
+E67-P1,E67,Apex Analytics,Data Engineering,Gold,150000
+E67-P2,E67,Veda Security,Security,Silver,60000
+E68-P0,E68,Lumen Learning,Leadership & Culture,Platinum,300000
+E68-P1,E68,Kite Payments,Sales & Marketing,Gold,150000
+E68-P2,E68,Apex Analytics,Data Engineering,Silver,60000
+E69-P0,E69,Veda Security,Security,Platinum,300000
+E69-P1,E69,Kite Payments,Sales & Marketing,Gold,150000
+E69-P2,E69,Orbit HR,Leadership & Culture,Silver,60000
+E70-P0,E70,Veda Security,Security,Platinum,300000
+E70-P1,E70,Lumen Learning,Leadership & Culture,Gold,150000
+E70-P2,E70,Kite Payments,Sales & Marketing,Silver,60000
+E71-P0,E71,Kite Payments,Sales & Marketing,Platinum,300000
+E71-P1,E71,Orbit HR,Leadership & Culture,Gold,150000
+E71-P2,E71,Lumen Learning,Leadership & Culture,Silver,60000
+E72-P0,E72,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E72-P1,E72,Canvas Labs,Design & UX,Gold,150000
+E72-P2,E72,Veda Security,Security,Silver,60000
+E73-P0,E73,Lumen Learning,Leadership & Culture,Platinum,300000
+E73-P1,E73,Kite Payments,Sales & Marketing,Gold,150000
+E73-P2,E73,Apex Analytics,Data Engineering,Silver,60000
+E74-P0,E74,Kite Payments,Sales & Marketing,Platinum,300000
+E74-P1,E74,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E74-P2,E74,Apex Analytics,Data Engineering,Silver,60000
+E75-P0,E75,Lumen Learning,Leadership & Culture,Platinum,300000
+E75-P1,E75,Orbit HR,Leadership & Culture,Gold,150000
+E75-P2,E75,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E76-P0,E76,Apex Analytics,Data Engineering,Platinum,300000
+E76-P1,E76,Veda Security,Security,Gold,150000
+E76-P2,E76,Orbit HR,Leadership & Culture,Silver,60000
+E77-P0,E77,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E77-P1,E77,Lumen Learning,Leadership & Culture,Gold,150000
+E77-P2,E77,Veda Security,Security,Silver,60000
+E78-P0,E78,Veda Security,Security,Platinum,300000
+E78-P1,E78,Orbit HR,Leadership & Culture,Gold,150000
+E78-P2,E78,Lumen Learning,Leadership & Culture,Silver,60000
+E79-P0,E79,Kite Payments,Sales & Marketing,Platinum,300000
+E79-P1,E79,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E79-P2,E79,Veda Security,Security,Silver,60000
+E80-P0,E80,Apex Analytics,Data Engineering,Platinum,300000
+E80-P1,E80,Orbit HR,Leadership & Culture,Gold,150000
+E80-P2,E80,Canvas Labs,Design & UX,Silver,60000
+E81-P0,E81,Lumen Learning,Leadership & Culture,Platinum,300000
+E81-P1,E81,Canvas Labs,Design & UX,Gold,150000
+E81-P2,E81,Apex Analytics,Data Engineering,Silver,60000
+E82-P0,E82,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E82-P1,E82,Apex Analytics,Data Engineering,Gold,150000
+E82-P2,E82,Canvas Labs,Design & UX,Silver,60000
+E83-P0,E83,Apex Analytics,Data Engineering,Platinum,300000
+E83-P1,E83,Lumen Learning,Leadership & Culture,Gold,150000
+E83-P2,E83,Veda Security,Security,Silver,60000
+E84-P0,E84,Apex Analytics,Data Engineering,Platinum,300000
+E84-P1,E84,Veda Security,Security,Gold,150000
+E84-P2,E84,Canvas Labs,Design & UX,Silver,60000
+E85-P0,E85,Apex Analytics,Data Engineering,Platinum,300000
+E85-P1,E85,Orbit HR,Leadership & Culture,Gold,150000
+E85-P2,E85,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E86-P0,E86,Lumen Learning,Leadership & Culture,Platinum,300000
+E86-P1,E86,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E86-P2,E86,Kite Payments,Sales & Marketing,Silver,60000
+E87-P0,E87,Canvas Labs,Design & UX,Platinum,300000
+E87-P1,E87,Apex Analytics,Data Engineering,Gold,150000
+E87-P2,E87,Orbit HR,Leadership & Culture,Silver,60000
+E88-P0,E88,Orbit HR,Leadership & Culture,Platinum,300000
+E88-P1,E88,Veda Security,Security,Gold,150000
+E88-P2,E88,Kite Payments,Sales & Marketing,Silver,60000
+E89-P0,E89,Lumen Learning,Leadership & Culture,Platinum,300000
+E89-P1,E89,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E89-P2,E89,Canvas Labs,Design & UX,Silver,60000
+E90-P0,E90,Apex Analytics,Data Engineering,Platinum,300000
+E90-P1,E90,Orbit HR,Leadership & Culture,Gold,150000
+E90-P2,E90,Veda Security,Security,Silver,60000
+E91-P0,E91,Apex Analytics,Data Engineering,Platinum,300000
+E91-P1,E91,Orbit HR,Leadership & Culture,Gold,150000
+E91-P2,E91,Veda Security,Security,Silver,60000
+E92-P0,E92,Kite Payments,Sales & Marketing,Platinum,300000
+E92-P1,E92,Orbit HR,Leadership & Culture,Gold,150000
+E92-P2,E92,Veda Security,Security,Silver,60000
+E93-P0,E93,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E93-P1,E93,Orbit HR,Leadership & Culture,Gold,150000
+E93-P2,E93,Lumen Learning,Leadership & Culture,Silver,60000
+E94-P0,E94,Veda Security,Security,Platinum,300000
+E94-P1,E94,Apex Analytics,Data Engineering,Gold,150000
+E94-P2,E94,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E95-P0,E95,Orbit HR,Leadership & Culture,Platinum,300000
+E95-P1,E95,Veda Security,Security,Gold,150000
+E95-P2,E95,Apex Analytics,Data Engineering,Silver,60000
+E96-P0,E96,Apex Analytics,Data Engineering,Platinum,300000
+E96-P1,E96,Nimbus Cloud,Cloud & DevOps,Gold,150000
+E96-P2,E96,Lumen Learning,Leadership & Culture,Silver,60000
+E97-P0,E97,Canvas Labs,Design & UX,Platinum,300000
+E97-P1,E97,Apex Analytics,Data Engineering,Gold,150000
+E97-P2,E97,Orbit HR,Leadership & Culture,Silver,60000
+E98-P0,E98,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E98-P1,E98,Orbit HR,Leadership & Culture,Gold,150000
+E98-P2,E98,Lumen Learning,Leadership & Culture,Silver,60000
+E99-P0,E99,Orbit HR,Leadership & Culture,Platinum,300000
+E99-P1,E99,Lumen Learning,Leadership & Culture,Gold,150000
+E99-P2,E99,Nimbus Cloud,Cloud & DevOps,Silver,60000
+E100-P0,E100,Nimbus Cloud,Cloud & DevOps,Platinum,300000
+E100-P1,E100,Veda Security,Security,Gold,150000
+E100-P2,E100,Apex Analytics,Data Engineering,Silver,60000

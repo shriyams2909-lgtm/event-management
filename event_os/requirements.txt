@@ -1,0 +1,14 @@
+# Core (required)
+streamlit>=1.37
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+joblib>=1.4
+reportlab>=4.0
+python-dotenv>=1.0
+
+# Optional - the app falls back cleanly when these are missing
+xgboost>=2.0        # no-show model uses XGBoost when present, sklearn HistGradientBoosting otherwise
+openai>=1.40        # GenAI drafting; template text is used without it or without OPENAI_API_KEY
+qrcode[pil]>=7.4    # QR images; token text is shown without it (segno also works)
+Pillow>=10.0        # image handling for QR output

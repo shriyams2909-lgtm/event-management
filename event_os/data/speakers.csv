@@ -1,0 +1,301 @@
+speaker_id,name,title,company,expertise,bio_facts
+S00,Speaker 00,Principal Engineer,Company 014,AI & ML,10 years in ai & ml|led 6 ai & ml programmes at scale|has spoken at 9 industry events
+S01,Speaker 01,Head of Product,Company 114,Data Engineering,7 years in data engineering|led 11 data engineering programmes at scale|has spoken at 19 industry events
+S02,Speaker 02,VP Data,Company 122,Cloud & DevOps,14 years in cloud & devops|led 7 cloud & devops programmes at scale|has spoken at 27 industry events
+S03,Speaker 03,Director of Design,Company 063,Security,18 years in security|led 14 security programmes at scale|has spoken at 20 industry events
+S04,Speaker 04,CISO,Company 133,Product Management,11 years in product management|led 5 product management programmes at scale|has spoken at 36 industry events
+S05,Speaker 05,Founder,Company 038,Leadership & Culture,11 years in leadership & culture|led 8 leadership & culture programmes at scale|has spoken at 52 industry events
+S06,Speaker 06,Principal Engineer,Company 144,Sales & Marketing,16 years in sales & marketing|led 9 sales & marketing programmes at scale|has spoken at 48 industry events
+S07,Speaker 07,Head of Product,Company 103,Design & UX,16 years in design & ux|led 10 design & ux programmes at scale|has spoken at 44 industry events
+S08,Speaker 08,VP Data,Company 082,AI & ML,18 years in ai & ml|led 6 ai & ml programmes at scale|has spoken at 44 industry events
+S09,Speaker 09,Director of Design,Company 156,Data Engineering,16 years in data engineering|led 13 data engineering programmes at scale|has spoken at 15 industry events
+S10,Speaker 10,CISO,Company 153,Cloud & DevOps,12 years in cloud & devops|led 7 cloud & devops programmes at scale|has spoken at 20 industry events
+S11,Speaker 11,Founder,Company 215,Security,17 years in security|led 7 security programmes at scale|has spoken at 23 industry events
+S12,Speaker 12,Principal Engineer,Company 026,Product Management,16 years in product management|led 11 product management programmes at scale|has spoken at 37 industry events
+S13,Speaker 13,Head of Product,Company 009,Leadership & Culture,7 years in leadership & culture|led 3 leadership & culture programmes at scale|has spoken at 22 industry events
+S14,Speaker 14,VP Data,Company 124,Sales & Marketing,12 years in sales & marketing|led 3 sales & marketing programmes at scale|has spoken at 59 industry events
+S15,Speaker 15,Director of Design,Company 168,Design & UX,5 years in design & ux|led 5 design & ux programmes at scale|has spoken at 15 industry events
+S16,Speaker 16,CISO,Company 024,AI & ML,16 years in ai & ml|led 8 ai & ml programmes at scale|has spoken at 44 industry events
+S17,Speaker 17,Founder,Company 010,Data Engineering,9 years in data engineering|led 3 data engineering programmes at scale|has spoken at 27 industry events
+S18,Speaker 18,Principal Engineer,Company 147,Cloud & DevOps,16 years in cloud & devops|led 9 cloud & devops programmes at scale|has spoken at 46 industry events
+S19,Speaker 19,Head of Product,Company 020,Security,5 years in security|led 7 security programmes at scale|has spoken at 5 industry events
+S20,Speaker 20,VP Data,Company 102,Product Management,19 years in product management|led 14 product management programmes at scale|has spoken at 11 industry events
+S21,Speaker 21,Director of Design,Company 095,Leadership & Culture,9 years in leadership & culture|led 8 leadership & culture programmes at scale|has spoken at 38 industry events
+S22,Speaker 22,CISO,Company 177,Sales & Marketing,17 years in sales & marketing|led 3 sales & marketing programmes at scale|has spoken at 37 industry events
+S23,Speaker 23,Founder,Company 041,Design & UX,13 years in design & ux|led 10 design & ux programmes at scale|has spoken at 39 industry events
+S24,Speaker 24,Principal Engineer,Company 137,AI & ML,16 years in ai & ml|led 6 ai & ml programmes at scale|has spoken at 14 industry events
+S25,Speaker 25,Head of Product,Company 249,Data Engineering,14 years in data engineering|led 7 data engineering programmes at scale|has spoken at 8 industry events
+S26,Speaker 26,VP Data,Company 220,Cloud & DevOps,17 years in cloud & devops|led 8 cloud & devops programmes at scale|has spoken at 24 industry events
+S27,Speaker 27,Director of Design,Company 139,Security,10 years in security|led 5 security programmes at scale|has spoken at 18 industry events
+S28,Speaker 28,CISO,Company 233,Product Management,16 years in product management|led 6 product management programmes at scale|has spoken at 15 industry events
+S29,Speaker 29,Founder,Company 163,Leadership & Culture,6 years in leadership & culture|led 9 leadership & culture programmes at scale|has spoken at 14 industry events
+S30,Speaker 30,Principal Engineer,Company 122,Sales & Marketing,10 years in sales & marketing|led 3 sales & marketing programmes at scale|has spoken at 14 industry events
+S31,Speaker 31,Head of Product,Company 073,Design & UX,7 years in design & ux|led 9 design & ux programmes at scale|has spoken at 49 industry events
+S32,Speaker 32,VP Data,Company 117,AI & ML,19 years in ai & ml|led 11 ai & ml programmes at scale|has spoken at 9 industry events
+S33,Speaker 33,Director of Design,Company 090,Data Engineering,13 years in data engineering|led 9 data engineering programmes at scale|has spoken at 30 industry events
+S34,Speaker 34,CISO,Company 026,Cloud & DevOps,13 years in cloud & devops|led 11 cloud & devops programmes at scale|has spoken at 51 industry events
+S35,Speaker 35,Founder,Company 224,Security,7 years in security|led 9 security programmes at scale|has spoken at 28 industry events
+S36,Speaker 36,Principal Engineer,Company 217,Product Management,13 years in product management|led 5 product management programmes at scale|has spoken at 51 industry events
+S37,Speaker 37,Head of Product,Company 058,Leadership & Culture,5 years in leadership & culture|led 13 leadership & culture programmes at scale|has spoken at 25 industry events
+S38,Speaker 38,VP Data,Company 191,Sales & Marketing,6 years in sales & marketing|led 3 sales & marketing programmes at scale|has spoken at 8 industry events
+S39,Speaker 39,Director of Design,Company 064,Design & UX,18 years in design & ux|led 14 design & ux programmes at scale|has spoken at 33 industry events
+S40,Speaker 40,CISO,Company 052,AI & ML,18 years in ai & ml|led 13 ai & ml programmes at scale|has spoken at 27 industry events
+S41,Speaker 41,Founder,Company 221,Data Engineering,17 years in data engineering|led 7 data engineering programmes at scale|has spoken at 34 industry events
+S42,Speaker 42,Principal Engineer,Company 189,Cloud & DevOps,7 years in cloud & devops|led 6 cloud & devops programmes at scale|has spoken at 16 industry events
+S43,Speaker 43,Head of Product,Company 095,Security,6 years in security|led 4 security programmes at scale|has spoken at 23 industry events
+S44,Speaker 44,VP Data,Company 057,Product Management,16 years in product management|led 14 product management programmes at scale|has spoken at 37 industry events
+S45,Speaker 45,Director of Design,Company 229,Leadership & Culture,14 years in leadership & culture|led 11 leadership & culture programmes at scale|has spoken at 9 industry events
+S46,Speaker 46,CISO,Company 237,Sales & Marketing,12 years in sales & marketing|led 12 sales & marketing programmes at scale|has spoken at 7 industry events
+S47,Speaker 47,Founder,Company 029,Design & UX,19 years in design & ux|led 14 design & ux programmes at scale|has spoken at 34 industry events
+S48,Speaker 48,Principal Engineer,Company 107,AI & ML,11 years in ai & ml|led 10 ai & ml programmes at scale|has spoken at 29 industry events
+S49,Speaker 49,Head of Product,Company 185,Data Engineering,10 years in data engineering|led 11 data engineering programmes at scale|has spoken at 36 industry events
+S50,Speaker 50,VP Data,Company 200,Cloud & DevOps,6 years in cloud & devops|led 5 cloud & devops programmes at scale|has spoken at 53 industry events
+S51,Speaker 51,Director of Design,Company 164,Security,15 years in security|led 7 security programmes at scale|has spoken at 28 industry events
+S52,Speaker 52,CISO,Company 087,Product Management,16 years in product management|led 8 product management programmes at scale|has spoken at 54 industry events
+S53,Speaker 53,Founder,Company 135,Leadership & Culture,9 years in leadership & culture|led 11 leadership & culture programmes at scale|has spoken at 48 industry events
+S54,Speaker 54,Principal Engineer,Company 196,Sales & Marketing,19 years in sales & marketing|led 13 sales & marketing programmes at scale|has spoken at 16 industry events
+S55,Speaker 55,Head of Product,Company 191,Design & UX,17 years in design & ux|led 13 design & ux programmes at scale|has spoken at 33 industry events
+S56,Speaker 56,VP Data,Company 040,AI & ML,15 years in ai & ml|led 14 ai & ml programmes at scale|has spoken at 21 industry events
+S57,Speaker 57,Director of Design,Company 021,Data Engineering,16 years in data engineering|led 10 data engineering programmes at scale|has spoken at 58 industry events
+S58,Speaker 58,CISO,Company 215,Cloud & DevOps,5 years in cloud & devops|led 8 cloud & devops programmes at scale|has spoken at 38 industry events
+S59,Speaker 59,Founder,Company 146,Security,15 years in security|led 11 security programmes at scale|has spoken at 26 industry events
+S60,Speaker 60,Principal Engineer,Company 044,Product Management,7 years in product management|led 11 product management programmes at scale|has spoken at 12 industry events
+S61,Speaker 61,Head of Product,Company 053,Leadership & Culture,7 years in leadership & culture|led 14 leadership & culture programmes at scale|has spoken at 14 industry events
+S62,Speaker 62,VP Data,Company 035,Sales & Marketing,19 years in sales & marketing|led 5 sales & marketing programmes at scale|has spoken at 34 industry events
+S63,Speaker 63,Director of Design,Company 115,Design & UX,11 years in design & ux|led 14 design & ux programmes at scale|has spoken at 23 industry events
+S64,Speaker 64,CISO,Company 095,AI & ML,18 years in ai & ml|led 9 ai & ml programmes at scale|has spoken at 57 industry events
+S65,Speaker 65,Founder,Company 017,Data Engineering,8 years in data engineering|led 3 data engineering programmes at scale|has spoken at 26 industry events
+S66,Speaker 66,Principal Engineer,Company 135,Cloud & DevOps,13 years in cloud & devops|led 3 cloud & devops programmes at scale|has spoken at 10 industry events
+S67,Speaker 67,Head of Product,Company 101,Security,14 years in security|led 5 security programmes at scale|has spoken at 45 industry events
+S68,Speaker 68,VP Data,Company 133,Product Management,7 years in product management|led 8 product management programmes at scale|has spoken at 55 industry events
+S69,Speaker 69,Director of Design,Company 011,Leadership & Culture,17 years in leadership & culture|led 13 leadership & culture programmes at scale|has spoken at 17 industry events
+S70,Speaker 70,CISO,Company 033,Sales & Marketing,15 years in sales & marketing|led 8 sales & marketing programmes at scale|has spoken at 24 industry events
+S71,Speaker 71,Founder,Company 229,Design & UX,7 years in design & ux|led 14 design & ux programmes at scale|has spoken at 12 industry events
+S72,Speaker 72,Principal Engineer,Company 030,AI & ML,8 years in ai & ml|led 4 ai & ml programmes at scale|has spoken at 33 industry events
+S73,Speaker 73,Head of Product,Company 025,Data Engineering,9 years in data engineering|led 4 data engineering programmes at scale|has spoken at 6 industry events
+S74,Speaker 74,VP Data,Company 039,Cloud & DevOps,19 years in cloud & devops|led 4 cloud & devops programmes at scale|has spoken at 17 industry events
+S75,Speaker 75,Director of Design,Company 037,Security,6 years in security|led 4 security programmes at scale|has spoken at 10 industry events
+S76,Speaker 76,CISO,Company 064,Product Management,11 years in product management|led 7 product management programmes at scale|has spoken at 14 industry events
+S77,Speaker 77,Founder,Company 223,Leadership & Culture,11 years in leadership & culture|led 8 leadership & culture programmes at scale|has spoken at 11 industry events
+S78,Speaker 78,Principal Engineer,Company 072,Sales & Marketing,10 years in sales & marketing|led 7 sales & marketing programmes at scale|has spoken at 36 industry events
+S79,Speaker 79,Head of Product,Company 081,Design & UX,14 years in design & ux|led 13 design & ux programmes at scale|has spoken at 51 industry events
+S80,Speaker 80,VP Data,Company 155,AI & ML,6 years in ai & ml|led 4 ai & ml programmes at scale|has spoken at 16 industry events
+S81,Speaker 81,Director of Design,Company 130,Data Engineering,12 years in data engineering|led 6 data engineering programmes at scale|has spoken at 15 industry events
+S82,Speaker 82,CISO,Company 141,Cloud & DevOps,19 years in cloud & devops|led 12 cloud & devops programmes at scale|has spoken at 19 industry events
+S83,Speaker 83,Founder,Company 086,Security,12 years in security|led 12 security programmes at scale|has spoken at 23 industry events
+S84,Speaker 84,Principal Engineer,Company 099,Product Management,11 years in product management|led 5 product management programmes at scale|has spoken at 52 industry events
+S85,Speaker 85,Head of Product,Company 179,Leadership & Culture,17 years in leadership & culture|led 7 leadership & culture programmes at scale|has spoken at 42 industry events
+S86,Speaker 86,VP Data,Company 078,Sales & Marketing,16 years in sales & marketing|led 11 sales & marketing programmes at scale|has spoken at 42 industry events
+S87,Speaker 87,Director of Design,Company 069,Design & UX,5 years in design & ux|led 14 design & ux programmes at scale|has spoken at 51 industry events
+S88,Speaker 88,CISO,Company 009,AI & ML,5 years in ai & ml|led 14 ai & ml programmes at scale|has spoken at 9 industry events
+S89,Speaker 89,Founder,Company 155,Data Engineering,19 years in data engineering|led 11 data engineering programmes at scale|has spoken at 38 industry events
+S90,Speaker 90,Principal Engineer,Company 195,Cloud & DevOps,16 years in cloud & devops|led 10 cloud & devops programmes at scale|has spoken at 46 industry events
+S91,Speaker 91,Head of Product,Company 152,Security,8 years in security|led 10 security programmes at scale|has spoken at 23 industry events
+S92,Speaker 92,VP Data,Company 047,Product Management,7 years in product management|led 13 product management programmes at scale|has spoken at 19 industry events
+S93,Speaker 93,Director of Design,Company 178,Leadership & Culture,6 years in leadership & culture|led 9 leadership & culture programmes at scale|has spoken at 24 industry events
+S94,Speaker 94,CISO,Company 055,Sales & Marketing,11 years in sales & marketing|led 6 sales & marketing programmes at scale|has spoken at 22 industry events
+S95,Speaker 95,Founder,Company 066,Design & UX,15 years in design & ux|led 4 design & ux programmes at scale|has spoken at 55 industry events
+S96,Speaker 96,Principal Engineer,Company 154,AI & ML,5 years in ai & ml|led 10 ai & ml programmes at scale|has spoken at 44 industry events
+S97,Speaker 97,Head of Product,Company 123,Data Engineering,10 years in data engineering|led 5 data engineering programmes at scale|has spoken at 53 industry events
+S98,Speaker 98,VP Data,Company 234,Cloud & DevOps,12 years in cloud & devops|led 5 cloud & devops programmes at scale|has spoken at 48 industry events
+S99,Speaker 99,Director of Design,Company 044,Security,14 years in security|led 11 security programmes at scale|has spoken at 44 industry events
+S100,Speaker 100,CISO,Company 213,Product Management,11 years in product management|led 6 product management programmes at scale|has spoken at 27 industry events
+S101,Speaker 101,Founder,Company 089,Leadership & Culture,17 years in leadership & culture|led 9 leadership & culture programmes at scale|has spoken at 11 industry events
+S102,Speaker 102,Principal Engineer,Company 097,Sales & Marketing,15 years in sales & marketing|led 10 sales & marketing programmes at scale|has spoken at 35 industry events
+S103,Speaker 103,Head of Product,Company 218,Design & UX,19 years in design & ux|led 13 design & ux programmes at scale|has spoken at 40 industry events
+S104,Speaker 104,VP Data,Company 169,AI & ML,7 years in ai & ml|led 4 ai & ml programmes at scale|has spoken at 44 industry events
+S105,Speaker 105,Director of Design,Company 053,Data Engineering,8 years in data engineering|led 13 data engineering programmes at scale|has spoken at 46 industry events
+S106,Speaker 106,CISO,Company 105,Cloud & DevOps,14 years in cloud & devops|led 13 cloud & devops programmes at scale|has spoken at 47 industry events
+S107,Speaker 107,Founder,Company 246,Security,17 years in security|led 6 security programmes at scale|has spoken at 58 industry events
+S108,Speaker 108,Principal Engineer,Company 073,Product Management,9 years in product management|led 11 product management programmes at scale|has spoken at 57 industry events
+S109,Speaker 109,Head of Product,Company 161,Leadership & Culture,15 years in leadership & culture|led 9 leadership & culture programmes at scale|has spoken at 29 industry events
+S110,Speaker 110,VP Data,Company 053,Sales & Marketing,12 years in sales & marketing|led 11 sales & marketing programmes at scale|has spoken at 57 industry events
+S111,Speaker 111,Director of Design,Company 211,Design & UX,7 years in design & ux|led 10 design & ux programmes at scale|has spoken at 57 industry events
+S112,Speaker 112,CISO,Company 074,AI & ML,11 years in ai & ml|led 12 ai & ml programmes at scale|has spoken at 55 industry events
+S113,Speaker 113,Founder,Company 004,Data Engineering,6 years in data engineering|led 14 data engineering programmes at scale|has spoken at 13 industry events
+S114,Speaker 114,Principal Engineer,Company 079,Cloud & DevOps,9 years in cloud & devops|led 12 cloud & devops programmes at scale|has spoken at 46 industry events
+S115,Speaker 115,Head of Product,Company 215,Security,15 years in security|led 14 security programmes at scale|has spoken at 5 industry events
+S116,Speaker 116,VP Data,Company 063,Product Management,14 years in product management|led 13 product management programmes at scale|has spoken at 7 industry events
+S117,Speaker 117,Director of Design,Company 083,Leadership & Culture,10 years in leadership & culture|led 12 leadership & culture programmes at scale|has spoken at 42 industry events
+S118,Speaker 118,CISO,Company 226,Sales & Marketing,8 years in sales & marketing|led 8 sales & marketing programmes at scale|has spoken at 14 industry events
+S119,Speaker 119,Founder,Company 160,Design & UX,17 years in design & ux|led 11 design & ux programmes at scale|has spoken at 31 industry events
+S120,Speaker 120,Principal Engineer,Company 135,AI & ML,8 years in ai & ml|led 4 ai & ml programmes at scale|has spoken at 17 industry events
+S121,Speaker 121,Head of Product,Company 019,Data Engineering,19 years in data engineering|led 4 data engineering programmes at scale|has spoken at 21 industry events
+S122,Speaker 122,VP Data,Company 148,Cloud & DevOps,11 years in cloud & devops|led 14 cloud & devops programmes at scale|has spoken at 7 industry events
+S123,Speaker 123,Director of Design,Company 117,Security,7 years in security|led 3 security programmes at scale|has spoken at 34 industry events
+S124,Speaker 124,CISO,Company 039,Product Management,18 years in product management|led 6 product management programmes at scale|has spoken at 39 industry events
+S125,Speaker 125,Founder,Company 039,Leadership & Culture,13 years in leadership & culture|led 12 leadership & culture programmes at scale|has spoken at 26 industry events
+S126,Speaker 126,Principal Engineer,Company 058,Sales & Marketing,12 years in sales & marketing|led 4 sales & marketing programmes at scale|has spoken at 40 industry events
+S127,Speaker 127,Head of Product,Company 048,Design & UX,14 years in design & ux|led 11 design & ux programmes at scale|has spoken at 59 industry events
+S128,Speaker 128,VP Data,Company 225,AI & ML,18 years in ai & ml|led 6 ai & ml programmes at scale|has spoken at 13 industry events
+S129,Speaker 129,Director of Design,Company 044,Data Engineering,13 years in data engineering|led 9 data engineering programmes at scale|has spoken at 21 industry events
+S130,Speaker 130,CISO,Company 128,Cloud & DevOps,5 years in cloud & devops|led 13 cloud & devops programmes at scale|has spoken at 6 industry events
+S131,Speaker 131,Founder,Company 020,Security,9 years in security|led 13 security programmes at scale|has spoken at 43 industry events
+S132,Speaker 132,Principal Engineer,Company 023,Product Management,6 years in product management|led 4 product management programmes at scale|has spoken at 44 industry events
+S133,Speaker 133,Head of Product,Company 097,Leadership & Culture,8 years in leadership & culture|led 8 leadership & culture programmes at scale|has spoken at 15 industry events
+S134,Speaker 134,VP Data,Company 092,Sales & Marketing,9 years in sales & marketing|led 7 sales & marketing programmes at scale|has spoken at 6 industry events
+S135,Speaker 135,Director of Design,Company 095,Design & UX,13 years in design & ux|led 8 design & ux programmes at scale|has spoken at 56 industry events
+S136,Speaker 136,CISO,Company 142,AI & ML,9 years in ai & ml|led 4 ai & ml programmes at scale|has spoken at 38 industry events
+S137,Speaker 137,Founder,Company 248,Data Engineering,5 years in data engineering|led 13 data engineering programmes at scale|has spoken at 58 industry events
+S138,Speaker 138,Principal Engineer,Company 103,Cloud & DevOps,16 years in cloud & devops|led 4 cloud & devops programmes at scale|has spoken at 54 industry events
+S139,Speaker 139,Head of Product,Company 142,Security,17 years in security|led 5 security programmes at scale|has spoken at 42 industry events
+S140,Speaker 140,VP Data,Company 219,Product Management,11 years in product management|led 7 product management programmes at scale|has spoken at 7 industry events
+S141,Speaker 141,Director of Design,Company 081,Leadership & Culture,15 years in leadership & culture|led 14 leadership & culture programmes at scale|has spoken at 33 industry events
+S142,Speaker 142,CISO,Company 134,Sales & Marketing,14 years in sales & marketing|led 7 sales & marketing programmes at scale|has spoken at 56 industry events
+S143,Speaker 143,Founder,Company 188,Design & UX,15 years in design & ux|led 10 design & ux programmes at scale|has spoken at 26 industry events
+S144,Speaker 144,Principal Engineer,Company 013,AI & ML,12 years in ai & ml|led 4 ai & ml programmes at scale|has spoken at 27 industry events
+S145,Speaker 145,Head of Product,Company 120,Data Engineering,16 years in data engineering|led 11 data engineering programmes at scale|has spoken at 54 industry events
+S146,Speaker 146,VP Data,Company 076,Cloud & DevOps,19 years in cloud & devops|led 11 cloud & devops programmes at scale|has spoken at 26 industry events
+S147,Speaker 147,Director of Design,Company 028,Security,19 years in security|led 5 security programmes at scale|has spoken at 5 industry events
+S148,Speaker 148,CISO,Company 101,Product Management,15 years in product management|led 12 product management programmes at scale|has spoken at 33 industry events
+S149,Speaker 149,Founder,Company 062,Leadership & Culture,7 years in leadership & culture|led 3 leadership & culture programmes at scale|has spoken at 45 industry events
+S150,Speaker 150,Principal Engineer,Company 120,Sales & Marketing,19 years in sales & marketing|led 13 sales & marketing programmes at scale|has spoken at 47 industry events
+S151,Speaker 151,Head of Product,Company 236,Design & UX,10 years in design & ux|led 13 design & ux programmes at scale|has spoken at 7 industry events
+S152,Speaker 152,VP Data,Company 235,AI & ML,17 years in ai & ml|led 3 ai & ml programmes at scale|has spoken at 17 industry events
+S153,Speaker 153,Director of Design,Company 174,Data Engineering,14 years in data engineering|led 7 data engineering programmes at scale|has spoken at 50 industry events
+S154,Speaker 154,CISO,Company 154,Cloud & DevOps,18 years in cloud & devops|led 7 cloud & devops programmes at scale|has spoken at 37 industry events
+S155,Speaker 155,Founder,Company 034,Security,5 years in security|led 11 security programmes at scale|has spoken at 44 industry events
+S156,Speaker 156,Principal Engineer,Company 052,Product Management,17 years in product management|led 8 product management programmes at scale|has spoken at 28 industry events
+S157,Speaker 157,Head of Product,Company 148,Leadership & Culture,17 years in leadership & culture|led 4 leadership & culture programmes at scale|has spoken at 58 industry events
+S158,Speaker 158,VP Data,Company 065,Sales & Marketing,8 years in sales & marketing|led 11 sales & marketing programmes at scale|has spoken at 44 industry events
+S159,Speaker 159,Director of Design,Company 242,Design & UX,18 years in design & ux|led 3 design & ux programmes at scale|has spoken at 11 industry events
+S160,Speaker 160,CISO,Company 163,AI & ML,16 years in ai & ml|led 8 ai & ml programmes at scale|has spoken at 22 industry events
+S161,Speaker 161,Founder,Company 155,Data Engineering,15 years in data engineering|led 3 data engineering programmes at scale|has spoken at 28 industry events
+S162,Speaker 162,Principal Engineer,Company 012,Cloud & DevOps,13 years in cloud & devops|led 12 cloud & devops programmes at scale|has spoken at 55 industry events
+S163,Speaker 163,Head of Product,Company 036,Security,12 years in security|led 9 security programmes at scale|has spoken at 16 industry events
+S164,Speaker 164,VP Data,Company 154,Product Management,18 years in product management|led 4 product management programmes at scale|has spoken at 29 industry events
+S165,Speaker 165,Director of Design,Company 138,Leadership & Culture,12 years in leadership & culture|led 10 leadership & culture programmes at scale|has spoken at 6 industry events
+S166,Speaker 166,CISO,Company 118,Sales & Marketing,17 years in sales & marketing|led 9 sales & marketing programmes at scale|has spoken at 59 industry events
+S167,Speaker 167,Founder,Company 084,Design & UX,9 years in design & ux|led 8 design & ux programmes at scale|has spoken at 21 industry events
+S168,Speaker 168,Principal Engineer,Company 067,AI & ML,11 years in ai & ml|led 6 ai & ml programmes at scale|has spoken at 6 industry events
+S169,Speaker 169,Head of Product,Company 067,Data Engineering,5 years in data engineering|led 13 data engineering programmes at scale|has spoken at 52 industry events
+S170,Speaker 170,VP Data,Company 126,Cloud & DevOps,18 years in cloud & devops|led 7 cloud & devops programmes at scale|has spoken at 25 industry events
+S171,Speaker 171,Director of Design,Company 194,Security,18 years in security|led 11 security programmes at scale|has spoken at 39 industry events
+S172,Speaker 172,CISO,Company 076,Product Management,18 years in product management|led 11 product management programmes at scale|has spoken at 30 industry events
+S173,Speaker 173,Founder,Company 204,Leadership & Culture,11 years in leadership & culture|led 4 leadership & culture programmes at scale|has spoken at 38 industry events
+S174,Speaker 174,Principal Engineer,Company 228,Sales & Marketing,5 years in sales & marketing|led 13 sales & marketing programmes at scale|has spoken at 40 industry events
+S175,Speaker 175,Head of Product,Company 090,Design & UX,15 years in design & ux|led 13 design & ux programmes at scale|has spoken at 46 industry events
+S176,Speaker 176,VP Data,Company 167,AI & ML,13 years in ai & ml|led 4 ai & ml programmes at scale|has spoken at 51 industry events
+S177,Speaker 177,Director of Design,Company 062,Data Engineering,13 years in data engineering|led 10 data engineering programmes at scale|has spoken at 43 industry events
+S178,Speaker 178,CISO,Company 249,Cloud & DevOps,14 years in cloud & devops|led 10 cloud & devops programmes at scale|has spoken at 42 industry events
+S179,Speaker 179,Founder,Company 095,Security,10 years in security|led 5 security programmes at scale|has spoken at 59 industry events
+S180,Speaker 180,Principal Engineer,Company 054,Product Management,9 years in product management|led 7 product management programmes at scale|has spoken at 48 industry events
+S181,Speaker 181,Head of Product,Company 177,Leadership & Culture,5 years in leadership & culture|led 12 leadership & culture programmes at scale|has spoken at 33 industry events
+S182,Speaker 182,VP Data,Company 214,Sales & Marketing,8 years in sales & marketing|led 5 sales & marketing programmes at scale|has spoken at 30 industry events
+S183,Speaker 183,Director of Design,Company 138,Design & UX,16 years in design & ux|led 8 design & ux programmes at scale|has spoken at 14 industry events
+S184,Speaker 184,CISO,Company 218,AI & ML,5 years in ai & ml|led 11 ai & ml programmes at scale|has spoken at 28 industry events
+S185,Speaker 185,Founder,Company 148,Data Engineering,19 years in data engineering|led 5 data engineering programmes at scale|has spoken at 11 industry events
+S186,Speaker 186,Principal Engineer,Company 221,Cloud & DevOps,5 years in cloud & devops|led 11 cloud & devops programmes at scale|has spoken at 53 industry events
+S187,Speaker 187,Head of Product,Company 228,Security,16 years in security|led 12 security programmes at scale|has spoken at 18 industry events
+S188,Speaker 188,VP Data,Company 106,Product Management,16 years in product management|led 3 product management programmes at scale|has spoken at 37 industry events
+S189,Speaker 189,Director of Design,Company 124,Leadership & Culture,7 years in leadership & culture|led 6 leadership & culture programmes at scale|has spoken at 56 industry events
+S190,Speaker 190,CISO,Company 123,Sales & Marketing,7 years in sales & marketing|led 12 sales & marketing programmes at scale|has spoken at 18 industry events
+S191,Speaker 191,Founder,Company 168,Design & UX,6 years in design & ux|led 3 design & ux programmes at scale|has spoken at 58 industry events
+S192,Speaker 192,Principal Engineer,Company 025,AI & ML,14 years in ai & ml|led 3 ai & ml programmes at scale|has spoken at 38 industry events
+S193,Speaker 193,Head of Product,Company 207,Data Engineering,7 years in data engineering|led 11 data engineering programmes at scale|has spoken at 33 industry events
+S194,Speaker 194,VP Data,Company 142,Cloud & DevOps,10 years in cloud & devops|led 6 cloud & devops programmes at scale|has spoken at 50 industry events
+S195,Speaker 195,Director of Design,Company 014,Security,18 years in security|led 9 security programmes at scale|has spoken at 15 industry events
+S196,Speaker 196,CISO,Company 003,Product Management,8 years in product management|led 9 product management programmes at scale|has spoken at 41 industry events
+S197,Speaker 197,Founder,Company 187,Leadership & Culture,9 years in leadership & culture|led 12 leadership & culture programmes at scale|has spoken at 26 industry events
+S198,Speaker 198,Principal Engineer,Company 066,Sales & Marketing,10 years in sales & marketing|led 6 sales & marketing programmes at scale|has spoken at 43 industry events
+S199,Speaker 199,Head of Product,Company 238,Design & UX,14 years in design & ux|led 5 design & ux programmes at scale|has spoken at 46 industry events
+S200,Speaker 200,VP Data,Company 209,AI & ML,18 years in ai & ml|led 13 ai & ml programmes at scale|has spoken at 5 industry events
+S201,Speaker 201,Director of Design,Company 203,Data Engineering,14 years in data engineering|led 8 data engineering programmes at scale|has spoken at 49 industry events
+S202,Speaker 202,CISO,Company 075,Cloud & DevOps,19 years in cloud & devops|led 10 cloud & devops programmes at scale|has spoken at 43 industry events
+S203,Speaker 203,Founder,Company 102,Security,15 years in security|led 8 security programmes at scale|has spoken at 40 industry events
+S204,Speaker 204,Principal Engineer,Company 061,Product Management,7 years in product management|led 7 product management programmes at scale|has spoken at 23 industry events
+S205,Speaker 205,Head of Product,Company 150,Leadership & Culture,6 years in leadership & culture|led 7 leadership & culture programmes at scale|has spoken at 32 industry events
+S206,Speaker 206,VP Data,Company 036,Sales & Marketing,14 years in sales & marketing|led 5 sales & marketing programmes at scale|has spoken at 12 industry events
+S207,Speaker 207,Director of Design,Company 132,Design & UX,15 years in design & ux|led 11 design & ux programmes at scale|has spoken at 33 industry events
+S208,Speaker 208,CISO,Company 227,AI & ML,14 years in ai & ml|led 7 ai & ml programmes at scale|has spoken at 46 industry events
+S209,Speaker 209,Founder,Company 083,Data Engineering,8 years in data engineering|led 8 data engineering programmes at scale|has spoken at 22 industry events
+S210,Speaker 210,Principal Engineer,Company 081,Cloud & DevOps,10 years in cloud & devops|led 5 cloud & devops programmes at scale|has spoken at 24 industry events
+S211,Speaker 211,Head of Product,Company 216,Security,17 years in security|led 6 security programmes at scale|has spoken at 10 industry events
+S212,Speaker 212,VP Data,Company 103,Product Management,18 years in product management|led 13 product management programmes at scale|has spoken at 15 industry events
+S213,Speaker 213,Director of Design,Company 033,Leadership & Culture,9 years in leadership & culture|led 6 leadership & culture programmes at scale|has spoken at 55 industry events
+S214,Speaker 214,CISO,Company 219,Sales & Marketing,14 years in sales & marketing|led 11 sales & marketing programmes at scale|has spoken at 8 industry events
+S215,Speaker 215,Founder,Company 218,Design & UX,8 years in design & ux|led 7 design & ux programmes at scale|has spoken at 34 industry events
+S216,Speaker 216,Principal Engineer,Company 152,AI & ML,19 years in ai & ml|led 5 ai & ml programmes at scale|has spoken at 27 industry events
+S217,Speaker 217,Head of Product,Company 141,Data Engineering,11 years in data engineering|led 3 data engineering programmes at scale|has spoken at 47 industry events
+S218,Speaker 218,VP Data,Company 161,Cloud & DevOps,6 years in cloud & devops|led 10 cloud & devops programmes at scale|has spoken at 54 industry events
+S219,Speaker 219,Director of Design,Company 024,Security,12 years in security|led 12 security programmes at scale|has spoken at 19 industry events
+S220,Speaker 220,CISO,Company 173,Product Management,12 years in product management|led 6 product management programmes at scale|has spoken at 31 industry events
+S221,Speaker 221,Founder,Company 237,Leadership & Culture,17 years in leadership & culture|led 10 leadership & culture programmes at scale|has spoken at 38 industry events
+S222,Speaker 222,Principal Engineer,Company 118,Sales & Marketing,18 years in sales & marketing|led 12 sales & marketing programmes at scale|has spoken at 55 industry events
+S223,Speaker 223,Head of Product,Company 165,Design & UX,16 years in design & ux|led 9 design & ux programmes at scale|has spoken at 38 industry events
+S224,Speaker 224,VP Data,Company 091,AI & ML,6 years in ai & ml|led 3 ai & ml programmes at scale|has spoken at 57 industry events
+S225,Speaker 225,Director of Design,Company 060,Data Engineering,5 years in data engineering|led 4 data engineering programmes at scale|has spoken at 7 industry events
+S226,Speaker 226,CISO,Company 137,Cloud & DevOps,15 years in cloud & devops|led 12 cloud & devops programmes at scale|has spoken at 8 industry events
+S227,Speaker 227,Founder,Company 222,Security,14 years in security|led 13 security programmes at scale|has spoken at 54 industry events
+S228,Speaker 228,Principal Engineer,Company 190,Product Management,15 years in product management|led 12 product management programmes at scale|has spoken at 45 industry events
+S229,Speaker 229,Head of Product,Company 068,Leadership & Culture,18 years in leadership & culture|led 4 leadership & culture programmes at scale|has spoken at 9 industry events
+S230,Speaker 230,VP Data,Company 075,Sales & Marketing,19 years in sales & marketing|led 11 sales & marketing programmes at scale|has spoken at 30 industry events
+S231,Speaker 231,Director of Design,Company 234,Design & UX,7 years in design & ux|led 7 design & ux programmes at scale|has spoken at 57 industry events
+S232,Speaker 232,CISO,Company 027,AI & ML,19 years in ai & ml|led 11 ai & ml programmes at scale|has spoken at 37 industry events
+S233,Speaker 233,Founder,Company 198,Data Engineering,13 years in data engineering|led 11 data engineering programmes at scale|has spoken at 28 industry events
+S234,Speaker 234,Principal Engineer,Company 171,Cloud & DevOps,13 years in cloud & devops|led 13 cloud & devops programmes at scale|has spoken at 10 industry events
+S235,Speaker 235,Head of Product,Company 191,Security,10 years in security|led 4 security programmes at scale|has spoken at 21 industry events
+S236,Speaker 236,VP Data,Company 114,Product Management,7 years in product management|led 10 product management programmes at scale|has spoken at 16 industry events
+S237,Speaker 237,Director of Design,Company 131,Leadership & Culture,7 years in leadership & culture|led 12 leadership & culture programmes at scale|has spoken at 52 industry events
+S238,Speaker 238,CISO,Company 232,Sales & Marketing,10 years in sales & marketing|led 14 sales & marketing programmes at scale|has spoken at 57 industry events
+S239,Speaker 239,Founder,Company 110,Design & UX,16 years in design & ux|led 5 design & ux programmes at scale|has spoken at 13 industry events
+S240,Speaker 240,Principal Engineer,Company 083,AI & ML,13 years in ai & ml|led 5 ai & ml programmes at scale|has spoken at 13 industry events
+S241,Speaker 241,Head of Product,Company 128,Data Engineering,10 years in data engineering|led 5 data engineering programmes at scale|has spoken at 30 industry events
+S242,Speaker 242,VP Data,Company 198,Cloud & DevOps,6 years in cloud & devops|led 3 cloud & devops programmes at scale|has spoken at 6 industry events
+S243,Speaker 243,Director of Design,Company 069,Security,17 years in security|led 4 security programmes at scale|has spoken at 56 industry events
+S244,Speaker 244,CISO,Company 089,Product Management,18 years in product management|led 5 product management programmes at scale|has spoken at 49 industry events
+S245,Speaker 245,Founder,Company 214,Leadership & Culture,16 years in leadership & culture|led 3 leadership & culture programmes at scale|has spoken at 36 industry events
+S246,Speaker 246,Principal Engineer,Company 231,Sales & Marketing,6 years in sales & marketing|led 7 sales & marketing programmes at scale|has spoken at 54 industry events
+S247,Speaker 247,Head of Product,Company 043,Design & UX,12 years in design & ux|led 3 design & ux programmes at scale|has spoken at 56 industry events
+S248,Speaker 248,VP Data,Company 116,AI & ML,11 years in ai & ml|led 13 ai & ml programmes at scale|has spoken at 11 industry events
+S249,Speaker 249,Director of Design,Company 012,Data Engineering,14 years in data engineering|led 3 data engineering programmes at scale|has spoken at 31 industry events
+S250,Speaker 250,CISO,Company 066,Cloud & DevOps,14 years in cloud & devops|led 13 cloud & devops programmes at scale|has spoken at 16 industry events
+S251,Speaker 251,Founder,Company 224,Security,6 years in security|led 7 security programmes at scale|has spoken at 5 industry events
+S252,Speaker 252,Principal Engineer,Company 192,Product Management,6 years in product management|led 11 product management programmes at scale|has spoken at 22 industry events
+S253,Speaker 253,Head of Product,Company 174,Leadership & Culture,5 years in leadership & culture|led 8 leadership & culture programmes at scale|has spoken at 10 industry events
+S254,Speaker 254,VP Data,Company 043,Sales & Marketing,7 years in sales & marketing|led 10 sales & marketing programmes at scale|has spoken at 27 industry events
+S255,Speaker 255,Director of Design,Company 231,Design & UX,7 years in design & ux|led 9 design & ux programmes at scale|has spoken at 16 industry events
+S256,Speaker 256,CISO,Company 123,AI & ML,16 years in ai & ml|led 7 ai & ml programmes at scale|has spoken at 26 industry events
+S257,Speaker 257,Founder,Company 172,Data Engineering,17 years in data engineering|led 7 data engineering programmes at scale|has spoken at 27 industry events
+S258,Speaker 258,Principal Engineer,Company 119,Cloud & DevOps,8 years in cloud & devops|led 10 cloud & devops programmes at scale|has spoken at 26 industry events
+S259,Speaker 259,Head of Product,Company 066,Security,16 years in security|led 3 security programmes at scale|has spoken at 40 industry events
+S260,Speaker 260,VP Data,Company 183,Product Management,5 years in product management|led 6 product management programmes at scale|has spoken at 47 industry events
+S261,Speaker 261,Director of Design,Company 095,Leadership & Culture,8 years in leadership & culture|led 7 leadership & culture programmes at scale|has spoken at 52 industry events
+S262,Speaker 262,CISO,Company 108,Sales & Marketing,8 years in sales & marketing|led 8 sales & marketing programmes at scale|has spoken at 48 industry events
+S263,Speaker 263,Founder,Company 167,Design & UX,12 years in design & ux|led 11 design & ux programmes at scale|has spoken at 52 industry events
+S264,Speaker 264,Principal Engineer,Company 052,AI & ML,11 years in ai & ml|led 12 ai & ml programmes at scale|has spoken at 47 industry events
+S265,Speaker 265,Head of Product,Company 074,Data Engineering,15 years in data engineering|led 11 data engineering programmes at scale|has spoken at 21 industry events
+S266,Speaker 266,VP Data,Company 160,Cloud & DevOps,15 years in cloud & devops|led 3 cloud & devops programmes at scale|has spoken at 20 industry events
+S267,Speaker 267,Director of Design,Company 025,Security,11 years in security|led 3 security programmes at scale|has spoken at 11 industry events
+S268,Speaker 268,CISO,Company 151,Product Management,12 years in product management|led 3 product management programmes at scale|has spoken at 46 industry events
+S269,Speaker 269,Founder,Company 202,Leadership & Culture,12 years in leadership & culture|led 5 leadership & culture programmes at scale|has spoken at 15 industry events
+S270,Speaker 270,Principal Engineer,Company 084,Sales & Marketing,14 years in sales & marketing|led 7 sales & marketing programmes at scale|has spoken at 16 industry events
+S271,Speaker 271,Head of Product,Company 193,Design & UX,9 years in design & ux|led 9 design & ux programmes at scale|has spoken at 19 industry events
+S272,Speaker 272,VP Data,Company 052,AI & ML,5 years in ai & ml|led 11 ai & ml programmes at scale|has spoken at 5 industry events
+S273,Speaker 273,Director of Design,Company 127,Data Engineering,19 years in data engineering|led 12 data engineering programmes at scale|has spoken at 59 industry events
+S274,Speaker 274,CISO,Company 129,Cloud & DevOps,7 years in cloud & devops|led 14 cloud & devops programmes at scale|has spoken at 46 industry events
+S275,Speaker 275,Founder,Company 190,Security,16 years in security|led 6 security programmes at scale|has spoken at 48 industry events
+S276,Speaker 276,Principal Engineer,Company 181,Product Management,7 years in product management|led 3 product management programmes at scale|has spoken at 51 industry events
+S277,Speaker 277,Head of Product,Company 044,Leadership & Culture,9 years in leadership & culture|led 9 leadership & culture programmes at scale|has spoken at 6 industry events
+S278,Speaker 278,VP Data,Company 012,Sales & Marketing,6 years in sales & marketing|led 3 sales & marketing programmes at scale|has spoken at 12 industry events
+S279,Speaker 279,Director of Design,Company 122,Design & UX,19 years in design & ux|led 3 design & ux programmes at scale|has spoken at 12 industry events
+S280,Speaker 280,CISO,Company 034,AI & ML,14 years in ai & ml|led 11 ai & ml programmes at scale|has spoken at 10 industry events
+S281,Speaker 281,Founder,Company 203,Data Engineering,5 years in data engineering|led 4 data engineering programmes at scale|has spoken at 15 industry events
+S282,Speaker 282,Principal Engineer,Company 207,Cloud & DevOps,13 years in cloud & devops|led 5 cloud & devops programmes at scale|has spoken at 11 industry events
+S283,Speaker 283,Head of Product,Company 209,Security,15 years in security|led 4 security programmes at scale|has spoken at 35 industry events
+S284,Speaker 284,VP Data,Company 037,Product Management,9 years in product management|led 11 product management programmes at scale|has spoken at 26 industry events
+S285,Speaker 285,Director of Design,Company 083,Leadership & Culture,9 years in leadership & culture|led 7 leadership & culture programmes at scale|has spoken at 7 industry events
+S286,Speaker 286,CISO,Company 094,Sales & Marketing,19 years in sales & marketing|led 4 sales & marketing programmes at scale|has spoken at 5 industry events
+S287,Speaker 287,Founder,Company 182,Design & UX,19 years in design & ux|led 11 design & ux programmes at scale|has spoken at 33 industry events
+S288,Speaker 288,Principal Engineer,Company 180,AI & ML,5 years in ai & ml|led 5 ai & ml programmes at scale|has spoken at 51 industry events
+S289,Speaker 289,Head of Product,Company 011,Data Engineering,11 years in data engineering|led 6 data engineering programmes at scale|has spoken at 17 industry events
+S290,Speaker 290,VP Data,Company 086,Cloud & DevOps,18 years in cloud & devops|led 5 cloud & devops programmes at scale|has spoken at 49 industry events
+S291,Speaker 291,Director of Design,Company 024,Security,18 years in security|led 3 security programmes at scale|has spoken at 33 industry events
+S292,Speaker 292,CISO,Company 231,Product Management,5 years in product management|led 7 product management programmes at scale|has spoken at 40 industry events
+S293,Speaker 293,Founder,Company 233,Leadership & Culture,7 years in leadership & culture|led 10 leadership & culture programmes at scale|has spoken at 49 industry events
+S294,Speaker 294,Principal Engineer,Company 217,Sales & Marketing,9 years in sales & marketing|led 3 sales & marketing programmes at scale|has spoken at 57 industry events
+S295,Speaker 295,Head of Product,Company 059,Design & UX,8 years in design & ux|led 4 design & ux programmes at scale|has spoken at 34 industry events
+S296,Speaker 296,VP Data,Company 103,AI & ML,13 years in ai & ml|led 4 ai & ml programmes at scale|has spoken at 56 industry events
+S297,Speaker 297,Director of Design,Company 185,Data Engineering,7 years in data engineering|led 5 data engineering programmes at scale|has spoken at 41 industry events
+S298,Speaker 298,CISO,Company 073,Cloud & DevOps,6 years in cloud & devops|led 12 cloud & devops programmes at scale|has spoken at 56 industry events
+S299,Speaker 299,Founder,Company 041,Security,14 years in security|led 12 security programmes at scale|has spoken at 56 industry events
